@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-11-29T06:00:23.788Z",
+  "updatedAt": "2026-11-29T17:27:24.622Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0da81l7",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "NFS2ROOT: 12-Year-Old Linux NFS Flaw Gives Attackers Root",
+      "brief": "S. S. 8) and called NFS2ROOT , lets remote attackers gain root without a password, account or user click. The vulnerability dates to 2014. 2 enabled (the default), and access to TCP port 2049. File servers, storage devices, build systems and Kubernetes storage nodes often use this port. The server doesn’t need to be exposed to the internet. An attacker can exploit it from inside the network if they can reach the service.",
+      "whyItMatters": "",
+      "words": 73,
+      "url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/11/image-65.png?resize=1024%2C602&ssl=1",
+      "published": "2026-11-29T10:01:16.000Z",
+      "capturedAt": "2026-11-29T17:27:24.621Z",
+      "tags": [
+        "Hack",
+        "Vulnerability",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "053gh7v",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "brief": "Rocket , an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users. In a notice emailed to its users, Rocket said it would shut down on December 31 and urged them to download their code and data before that date. The startup has also begun displaying the shutdown date on its website when users attempt to purchase a plan and has stopped accepting new purchases. A Rocket spokesperson told TechCrunch that the decision to wind down came after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani in late September. The startup had “only a couple of months of runway left” at the time, the spokesperson said.",
+      "whyItMatters": "",
+      "words": 140,
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch — AI",
+      "sourceSite": "techcrunch.com",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+      "published": "2026-11-29T15:36:00.000Z",
+      "capturedAt": "2026-11-29T17:27:22.824Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "0b4g9fp",
       "channel": "sec",
@@ -12778,50 +12818,6 @@
       "capturedAt": "2026-09-09T16:03:42.900Z",
       "tags": [
         "Artificial Intelligence",
-        "Anthropic"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "08e1tp5",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Chrome V8 Zero-Day Exploited in the Wild Enables Code Execution Inside Sandbox",
-      "brief": "Google on Thursday released updates to patch 230 security vulnerabilities, including one that has come under active exploitation in the wild. The medium-severity vulnerability, assigned the CVE identifier CVE-2026-87491 (CVSS score: N/A), has been described as an out-of-bounds bug in V8, Chrome's JavaScript and WebAssembly engine. \"Out-of-bounds write in V8 in Google Chrome prior to",
-      "whyItMatters": "",
-      "words": 55,
-      "url": "https://thehackernews.com/2026/09/chrome-v8-zero-day-exploited-in-wild.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZvl2DE9GFM-4rdFgtQOOp1Dk3Xgp7xWysUv5zKTFwxqWYTurcgXgE-PDMn3_2AAIihh4YeiRvmwpb6GVDB1-8kxqasUWwX-FFa4mA41kXpFbzdt9hOvzW4xcyKBFttqIzbFSl-1SSSO0P_URv3Sy9QamkQZ55qzX5Y9Kmv5NdBCBHXCcUziiO6mfrqURE/s1600/chrome-zeroday.jpg",
-      "published": "2026-09-09T09:11:03.000Z",
-      "capturedAt": "2026-09-09T10:53:13.304Z",
-      "tags": [
-        "Vulnerability",
-        "Exploit",
-        "Patch"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "00b2qh2",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "What OpenAI’s latest controversy tells us about the future of math",
-      "brief": "AI companies are making impressive mathematical strides. Human mathematicians are losing out. OpenAI’s latest mathematical milestone has quickly become mired in controversy. Today, the company announced that its agents have solved one of the Millennium Prize Problems, some of the most important open problems in mathematics. Under normal circumstances, that solution would be a huge feather in OpenAI’s cap. But the announcement has been overshadowed by accusations that OpenAI used NYU mathematician Tristan Buckmaster’s and Anthropic employee Levent Alpöge’s AI-assisted work on the problem as a jumping-off point and failed to credit them. OpenAI has denied the accusations. It remains uncertain if OpenAI’s models made use of the work completed by Buckmaster and Alpöge, though Sébastien Bubeck, a member of the technical staff at OpenAI, said in a press briefing that the team was inspired to pursue the problem after hearing a rumor about Buckmaster and Alpöge’s efforts.",
-      "whyItMatters": "",
-      "words": 148,
-      "url": "https://www.technologyreview.com/2026/09/08/1143747/what-openais-latest-controversy-tells-us-about-the-future-of-math/",
-      "source": "MIT Technology Review — AI",
-      "sourceSite": "technologyreview.com",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/math-2c.jpg?resize=1200,600",
-      "published": "2026-09-09T03:10:08.000Z",
-      "capturedAt": "2026-09-09T10:53:11.753Z",
-      "tags": [
-        "Model",
-        "Openai",
         "Anthropic"
       ],
       "rewritten": false
