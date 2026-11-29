@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-11-29T17:27:24.622Z",
+  "updatedAt": "2026-11-29T23:45:50.069Z",
   "count": 600,
   "stories": [
+    {
+      "id": "150oc6o",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "brief": "In this article Protect against a threat playbook Two articles, one playbook Try it In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool. Built for autonomous AI penetration testing, the framework can plan and execute an attack loop with little human intervention: a planner agent chooses the next move, worker agents run tools like nmap, curl and Impacket, and the operation continues at machine speed. That rapid evolution has caught the attention of Microsoft Threat Intelligence. Our October report on Storm-0940 examined the actor’s use of ARTEX, and our in-product Microsoft Defender Threat Intelligence report is tracking its abuse by cybercriminals targeting the financial sector. Microsoft Perception is a multi-agent system that drives security outcomes, and it puts that intelligence to work. Through playbooks, Perception brings agents together to carry out security workflows.",
+      "whyItMatters": "",
+      "words": 141,
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "source": "Microsoft Security Blog",
+      "sourceSite": "microsoft.com",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/image-61.webp",
+      "published": "2026-11-29T18:15:41.000Z",
+      "capturedAt": "2026-11-29T23:45:50.069Z",
+      "tags": [
+        "Malware",
+        "Exploit",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "02z9go9",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "brief": "Nvidia’s on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company’s sale of chips to intermediaries who may have been smuggling them to China . On Thursday, Huang will then have to face the Senate Banking Committee in a public hearing. Lawmakers on either side of the aisle are unlikely to let the issue drop after this week. House Democrats and Senate Minority Leader Chuck Schumer have made it clear that they’re not inclined to let Jensen Huang off the hook.",
+      "whyItMatters": "",
+      "words": 150,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+      "published": "2026-11-29T21:43:48.000Z",
+      "capturedAt": "2026-11-29T23:45:48.473Z",
+      "tags": [
+        "Nvidia"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0da81l7",
       "channel": "sec",
@@ -12776,49 +12818,6 @@
         "Model",
         "Agent",
         "Nvidia"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "172enbu",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "FBI puts its cyber strategy on paper",
-      "brief": "The FBI on Wednesday released its first-ever public cybersecurity strategy that details how the agency will combat malicious hackers and digital criminal gangs. C. “We know that cybercrime and nation-state hacking right now is continuing to increase in complexity, sophistication and tempo,” he added. ”",
-      "whyItMatters": "",
-      "words": 45,
-      "url": "https://therecord.media/fbi-releases-first-public-cybersecurity-strategy",
-      "source": "The Record",
-      "sourceSite": "therecord.media",
-      "image": "http://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg",
-      "published": "2026-09-09T15:37:00.000Z",
-      "capturedAt": "2026-09-09T16:03:44.686Z",
-      "tags": [
-        "Hack",
-        "Cyber",
-        "Security"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0jvaus8",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Worried Anthropic researchers warn that AI ‘could kill all humans’",
-      "brief": "A departing researcher says AI companies are ‘gambling with our lives’ by racing to develop self-improving AI. A departing researcher says AI companies are ‘gambling with our lives’ by racing to develop self-improving AI. A senior Anthropic safety researcher has said there is more than a 10 percent chance artificial intelligence “could kill all humans” by the end of the decade, just hours after a colleague resigned over fears the AI lab and its rivals are carelessly racing to build “superhuman systems” they cannot control. In a post on X announcing his departure, Jacob Coxon, a researcher who has trained AI systems at Anthropic, said he had quit the company over its lax approach to safety. ”",
-      "whyItMatters": "",
-      "words": 117,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/991927/anthropic-ai-kill-all-humans",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK269_ANTHROPIC_2_A-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "2026-09-09T09:56:28.000Z",
-      "capturedAt": "2026-09-09T16:03:42.900Z",
-      "tags": [
-        "Artificial Intelligence",
-        "Anthropic"
       ],
       "rewritten": false
     }
