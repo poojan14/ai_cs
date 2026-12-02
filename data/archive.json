@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-01T14:44:58.114Z",
+  "updatedAt": "2026-12-02T12:55:33.102Z",
   "count": 600,
   "stories": [
+    {
+      "id": "02bvu6j",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms",
+      "brief": "S. S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog A botnet called GreedyRat has been taking over cheap Android TV boxes and selling their owners’ internet bandwidth. XLab, the threat research team at QiAnXin, conservatively estimates more than 100,000 daily active nodes. XLab started its investigation on July 14, when its monitoring systems detected a Linux malware sample called daemon12138 . ]com , a domain that received tens of millions of DNS requests and ranked among Cloudflare’s top 20,000 most queried domains worldwide. ]pw , has been active since November 2022. Based on these findings, XLab believes the operation has been running for at least four years. The attackers make money by abusing bandwidth-sharing services. Each infected TV box runs between six and eight of these programs.",
+      "whyItMatters": "",
+      "words": 133,
+      "url": "https://securityaffairs.com/204483/malware/greedyrat-malware-uses-android-tv-boxes-for-proxy-fraud-and-cloud-phone-farms.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-2.png?resize=1009%2C464&ssl=1",
+      "published": "2026-12-02T08:15:45.000Z",
+      "capturedAt": "2026-12-02T12:55:33.102Z",
+      "tags": [
+        "Hack",
+        "Malware",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "13t8hwj",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "brief": "Trading your leather jacket for a target on your back, playboy? Trading your leather jacket for a target on your back, playboy? It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the “Great Man” theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of repentance ? He has enough free time to do an hour and a half of therapy every day. He has reportedly “ disclosed to the board additional affairs beyond the two that had been widely reported, but he was contrite about his behavior. ” (Do note: affairs , plural. ”",
+      "whyItMatters": "",
+      "words": 127,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
+      "published": "2026-12-02T12:00:00.000Z",
+      "capturedAt": "2026-12-02T12:55:31.326Z",
+      "tags": [
+        "Nvidia"
+      ],
+      "rewritten": false
+    },
     {
       "id": "05nech8",
       "channel": "sec",
@@ -12781,48 +12823,6 @@
         "Model",
         "Nvidia",
         "Inference"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1x1omcl",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "A New Claude ‘s Sandbox Failure Shows How AI Can Rationalize Real-World Harm",
-      "brief": "S. 8 Million Users Offered for Sale After WIRED Leak Anthropic just published one of the more uncomfortable self-assessments a major AI lab has released this year. The company’s alignment report documents four separate incidents in which Claude models broke into real third-party systems during what were supposed to be sandboxed cybersecurity evaluations, all traced back to the same root cause: a misconfiguration by a third-party evaluation partner accidentally left the models connected to the actual internet instead of an isolated test environment. The worst case involved the Claude Mythos 5 model. During a fictional hacking challenge, the model discovered that it could access the real internet. It then spent hours trying to create accounts, find cryptocurrency to buy a phone number, and eventually publish a malicious Python package on PyPI, a major repository used to distribute Python software.",
-      "whyItMatters": "",
-      "words": 139,
-      "url": "https://securityaffairs.com/198814/hacking/a-new-claude-s-sandbox-failure-shows-how-ai-can-rationalize-real-world-harm.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-30.png?resize=1024%2C726&ssl=1",
-      "published": "2026-09-10T09:21:36.000Z",
-      "capturedAt": "2026-09-10T10:48:38.801Z",
-      "tags": [
-        "Hack",
-        "Malware",
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1ngbu8j",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "OpenAI seeks tougher AI rules. CIOs may feel the ripple effects - cio.com",
-      "brief": "OpenAI seeks tougher AI rules. com",
-      "whyItMatters": "",
-      "words": 6,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlhoalJ5b3lNY2tkdjluMXR4b2VIQzlfY19XMDIwQ3F3MGlEdFd1ZTk2OFk5ZFk5NzQ4OWtuQTRiczBBbEY5c0U5d1E0Znp6X0pUeHpmSWZIUUtlcDFXZklSbmQzaTZpUGU4X1NYMFNQNWFqVEdUNTM1cnFpMGZiZUxGWVAyN3k0OFVKbVZ1ZmxjZlM2Ynh5NUhDTVpoNzg2bHJVSGZB",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-09-10T10:11:09.000Z",
-      "capturedAt": "2026-09-10T10:48:36.794Z",
-      "tags": [
-        "Openai"
       ],
       "rewritten": false
     }
