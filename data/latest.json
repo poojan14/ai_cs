@@ -1,47 +1,48 @@
 {
-  "generatedAt": "2026-12-02T12:55:33.102Z",
-  "nextUpdateAt": "2026-12-02T15:55:33.102Z",
+  "generatedAt": "2026-12-03T17:02:38.446Z",
+  "nextUpdateAt": "2026-12-03T20:02:38.446Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "13t8hwj",
+      "id": "0061sgf",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Will Congress hunt Jensen Huang for sport?",
-      "brief": "Trading your leather jacket for a target on your back, playboy? Trading your leather jacket for a target on your back, playboy? It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the “Great Man” theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of repentance ? He has enough free time to do an hour and a half of therapy every day. He has reportedly “ disclosed to the board additional affairs beyond the two that had been widely reported, but he was contrite about his behavior. ” (Do note: affairs , plural. ”",
+      "title": "Building for two complementary modes of AI work",
+      "brief": "How AI teammates and AI operators enable both AI and human employees to do their best work. To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself?",
       "whyItMatters": "",
-      "words": 127,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0%2C10.749469186438%2C100%2C78.501061627125&w=1200",
-      "published": "2026-12-02T12:00:00.000Z",
-      "capturedAt": "2026-12-02T12:55:31.326Z",
+      "words": 121,
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review — AI",
+      "sourceSite": "technologyreview.com",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
+      "published": "2026-12-03T14:00:00.000Z",
+      "capturedAt": "2026-12-03T17:02:37.038Z",
       "tags": [
-        "Nvidia"
+        "Chatbot",
+        "Agent"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "02bvu6j",
+      "id": "0cezowu",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "GreedyRat Malware Uses Android TV Boxes for Proxy Fraud and Cloud Phone Farms",
-      "brief": "S. S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog A botnet called GreedyRat has been taking over cheap Android TV boxes and selling their owners’ internet bandwidth. XLab, the threat research team at QiAnXin, conservatively estimates more than 100,000 daily active nodes. XLab started its investigation on July 14, when its monitoring systems detected a Linux malware sample called daemon12138 . ]com , a domain that received tens of millions of DNS requests and ranked among Cloudflare’s top 20,000 most queried domains worldwide. ]pw , has been active since November 2022. Based on these findings, XLab believes the operation has been running for at least four years. The attackers make money by abusing bandwidth-sharing services. Each infected TV box runs between six and eight of these programs.",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "brief": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
       "whyItMatters": "",
-      "words": 133,
-      "url": "https://securityaffairs.com/204483/malware/greedyrat-malware-uses-android-tv-boxes-for-proxy-fraud-and-cloud-phone-farms.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-2.png?resize=1009%2C464&ssl=1",
-      "published": "2026-12-02T08:15:45.000Z",
-      "capturedAt": "2026-12-02T12:55:33.102Z",
+      "words": 59,
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png",
+      "published": "2026-12-03T14:13:09.000Z",
+      "capturedAt": "2026-12-03T17:02:38.446Z",
       "tags": [
-        "Hack",
         "Malware",
-        "Cyber"
+        "Cyber",
+        "Attack"
       ],
       "rewritten": false
     }
