@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-03T17:02:38.446Z",
+  "updatedAt": "2026-12-04T09:31:38.061Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0hf67d3",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "brief": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. The Acronis Backup plugin connects cPanel, WHM , and Plesk web-hosting control panels to Acronis Cyber Protect Cloud for easy disaster recovery of websites, databases, mailboxes, and hosting accounts. Tracked as CVE-2026-87887 , this high-severity flaw stems from an incorrect authorization weakness that lets unprivileged remote attackers access sensitive information. According to an advisory issued by Acronis on Thursday, threat actors are now abusing the security issue in attacks targeting the cPanel and WHM backup plugin. \"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,\" Acronis warned . 12-659 as soon as possible. 1031 using the following command:",
+      "whyItMatters": "",
+      "words": 131,
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "sourceSite": "bleepingcomputer.com",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Acronis.jpg",
+      "published": "2026-12-04T07:37:14.000Z",
+      "capturedAt": "2026-12-04T09:31:38.061Z",
+      "tags": [
+        "Hack",
+        "Vulnerability",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1wrrmvk",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+      "brief": "Google has released MedGemma 2 , which it calls its most advanced open model for health AI developers. MedGemma 2 is an open medical model family from Google, built on Gemma 4, that reads clinical text, images, and records and calls tools. It ships in 2 sizes: a 26B Mixture-of-Experts model for servers and a compact E4B model for phones and laptops. The practical shift is from medical Q&A to agentic workflows. Think FHIR record queries, guideline-based score code, and answers that cite their sources. com chrome extension . 5B effective). Validated at 128K context; the 26B architecture supports up to 256K. Runs on: 26B needs ~58 GB in BF16 (80 GB+ GPU recommended). E4B needs ~18 GB in BF16, or ~4 to 5 GB as a 4/8-bit LiteRT-LM build on phones, tablets, and laptops.",
+      "whyItMatters": "",
+      "words": 135,
+      "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "",
+      "published": "2026-12-04T08:17:08.000Z",
+      "capturedAt": "2026-12-04T09:31:36.089Z",
+      "tags": [
+        "Model",
+        "Agent",
+        "Inference"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0cezowu",
       "channel": "sec",
@@ -12783,46 +12827,6 @@
         "Robot",
         "Training Data"
       ],
-      "rewritten": false
-    },
-    {
-      "id": "1lnap5f",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Protecting organizations from AI-assisted executive impersonation and invoice fraud",
-      "brief": "In this article Attack chain overview Email Delivery Domain registration Generative AI usage Mitigation and protection guidance Microsoft Defender detections Microsoft Security Copilot Threat intelligence reports MITRE ATT&CK Techniques observed Indicators of compromise (IOC) Learn More Threat actors are increasingly improving their tactics to make suspicious emails look like legitimate email notifications to potential victims, deploying techniques that impersonate internally sent emails from executive team members. While this technique is not new, the adoption of AI has enabled threat actors to improve their campaign templates and construct emails tailored to their recipients. Additionally, threat actors are incorporating multiple techniques within the same email to improve the overall narrative further. In this blog, we will discuss a recent campaign observed using third-party email delivery infrastructure to send out over a million financial fraud scam emails that displayed multiple indicators consistent with the use of generative AI during email template creation.",
-      "whyItMatters": "",
-      "words": 149,
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/10/protecting-organizations-ai-assisted-executive-impersonation-invoice-fraud/",
-      "source": "Microsoft Security Blog",
-      "sourceSite": "microsoft.com",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/09/image-38.webp",
-      "published": "2026-09-10T17:23:05.000Z",
-      "capturedAt": "2026-09-10T20:30:17.275Z",
-      "tags": [
-        "Malware",
-        "Vulnerability",
-        "Phishing"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1hq7k8h",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Powering AI is an architecture problem",
-      "brief": "Moving power protection up the voltage stack, outside the building, and into the power path doesn't just solve outages; it changes density, permitting timelines and backup power economics. On July 22, 2026, a transmission line fault in Ashburn, Virginia—the heart of the world's largest data center cluster—knocked more than 3 gigawatts of load off the grid in seconds. And it wasn't the first time. Two years earlier, a single failed surge arrester dropped roughly 60 Virginia facilities and 1,500 megawatts at once. No one could anticipate so much uniform load responding to grid faults the same way, at the same time. The AI power debate is mostly about generation: more turbines, more solar, more transmission. The grid needs more electrons. But the outages in Virginia weren't supply failures; they were architecture failures. And a giant wave of interconnections is arriving on that same architecture, putting grid reliability at risk.",
-      "whyItMatters": "",
-      "words": 149,
-      "url": "https://www.technologyreview.com/2026/09/10/1141649/powering-ai-is-an-architecture-problem/",
-      "source": "MIT Technology Review — AI",
-      "sourceSite": "technologyreview.com",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/08/ON-contributed-image.jpg?w=840",
-      "published": "2026-09-10T11:00:00.000Z",
-      "capturedAt": "2026-09-10T20:30:15.681Z",
-      "tags": [],
       "rewritten": false
     }
   ]
