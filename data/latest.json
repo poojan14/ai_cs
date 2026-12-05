@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-05T11:34:14.394Z",
-  "nextUpdateAt": "2026-12-05T14:34:14.394Z",
+  "generatedAt": "2026-12-05T19:57:54.054Z",
+  "nextUpdateAt": "2026-12-05T22:57:54.054Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "1xsr3rx",
+      "id": "1eoe0m7",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "AWS, Anthropic & OpenAI: This Week's Top Five Stories in AI - AI Magazine",
-      "brief": "AWS, Anthropic & OpenAI: This Week's Top Five Stories in AI AI Magazine",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "brief": "Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. Two of the biggest AI firms back US government’s call to speed up the adoption of post-quantum cryptography. OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the “frontier SI companies” referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. ” The companies also said they are further tightening security around their bleeding-edge models, will not share their discovery methods, and are tightening guardrails on their commercial models.",
       "whyItMatters": "",
-      "words": 13,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3BmWlZfVFhjb3lYZVdISGU5WFJFTVczMldIc1pYd3FsYzZ2Mk9UdWpNR0NwdU1SdTgyUWZzellvSGZmUnBsUS1MUXdoMGYtQnB2VDlhay1ZQ1llTmpRQ1VzWjhBRDh0dlFDMF80RkJlZjQwSkxCWWNITGdfbGp0SE9OM0QtRDcwX1NPS3FTQk9NT0szSE1yWjJpV3RkQTJIeElKQTNXTl9qUkpiTG1BMnc4Yw",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-12-05T09:30:00.000Z",
-      "capturedAt": "2026-12-05T11:34:13.430Z",
+      "words": 133,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "published": "2026-12-05T19:49:32.000Z",
+      "capturedAt": "2026-12-05T19:57:52.359Z",
       "tags": [
         "Openai",
         "Anthropic"
@@ -25,24 +25,24 @@
       "rewritten": false
     },
     "sec": {
-      "id": "0wbyqe1",
+      "id": "11riyjd",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "brief": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. 0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "title": "BreachForums leak was copied on handover day in August, not stolen in November",
+      "brief": "S. S. S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog The BreachForums database that a rival forum published on 1 December wasn’t stolen in November. The files say it was copied on 11 August, the day the old administrator handed the site to someone else. Ransomnews went through the package and built a timeline that contradicts the leaker’s story. The leaker posts as “diencracked” and runs Breached, a competing forum. st “in retaliation against the clone forum” and gave 29 November as the date, according to The Cyber Express, which cited KELA’s finding that Breached is run by Diencracked with the TeamPCP crew. ”",
       "whyItMatters": "",
-      "words": 39,
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
-      "published": "2026-12-05T11:04:59.000Z",
-      "capturedAt": "2026-12-05T11:34:14.394Z",
+      "words": 113,
+      "url": "https://securityaffairs.com/204734/security/breachforums-leak-was-copied-on-handover-day-in-august-not-stolen-in-november.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-8.png",
+      "published": "2026-12-05T14:03:53.000Z",
+      "capturedAt": "2026-12-05T19:57:54.053Z",
       "tags": [
+        "Breach",
         "Hack",
-        "Vulnerability",
-        "Exploit"
+        "Phishing"
       ],
       "rewritten": false
     }
