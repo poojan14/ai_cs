@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-04T20:25:04.716Z",
+  "updatedAt": "2026-12-05T02:46:34.304Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1yvc7aa",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+      "brief": "S. S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog HiveMind is a previously unknown plugin discovered by Kaspersky researchers while investigating EAGERBEE, a modular backdoor used by Chinese-speaking groups such as CoughingDown, Worok, and Obstinate Mogwai for cyber espionage. During routine threat hunting, researchers found the new tool in data collected from dozens of infected systems in Russia and Belarus. The initial infection method remains unknown. dll) and register it as a service running under svchost. dll sample was compiled in May 2023 but was first found on infected systems in November 2025. ]com. Solar 4RAYS had already documented this persistence technique in May 2025, suggesting that this part of the attack is not new.",
+      "whyItMatters": "",
+      "words": 124,
+      "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-7.png?resize=957%2C1024&ssl=1",
+      "published": "2026-12-04T22:34:20.000Z",
+      "capturedAt": "2026-12-05T02:46:34.304Z",
+      "tags": [
+        "Hack",
+        "Cyber",
+        "Attack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1xnuyfh",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "brief": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. ) Interestingly, OpenAI also introduced new versions of its flagship models on November 17. The lack of an immediate bump in revenue could suggest the new models haven’t taken off as quickly as the AI lab hoped they would. In other words, users may have to buy more credits or upgrade their subscription plans if they want to rely heavily on the new models. If users are thirsty enough for these models, that could help OpenAI boost revenue in the quarters to come.",
+      "whyItMatters": "",
+      "words": 128,
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch — AI",
+      "sourceSite": "techcrunch.com",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "published": "2026-12-05T00:14:47.000Z",
+      "capturedAt": "2026-12-05T02:46:32.680Z",
+      "tags": [
+        "Model",
+        "Openai"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0o143cz",
       "channel": "sec",
@@ -12785,46 +12828,6 @@
         "Neural",
         "Agent"
       ],
-      "rewritten": false
-    },
-    {
-      "id": "1xzj7w2",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Detect and disrupt AI-themed attacks with Microsoft Defender",
-      "brief": "Every wave of technology excitement creates a new opportunity for cyberattackers, and AI is no exception. Microsoft Threat Intelligence has published research showing a growing set of campaigns that impersonate popular AI platforms and tools, including ChatGPT, Microsoft Copilot, DeepSeek, and Claude. 1 The goal is to make phishing, search-driven malware campaigns, and malvertising—which is malicious advertising that uses online ads to lure users to harmful sites, downloads, or redirect chains—more convincing. A ChatGPT-themed phishing campaign sent up to 100,000 emails in a single day, tricking users into updating their ChatGPT Plus payment information and stealing personal and credit card data. These campaigns do not represent a compromise of the AI services being referenced. They represent something more familiar—cyberattackers doing what they have always done: borrowing trust. Right now, AI brands can carry significant trust and curiosity, making them attractive themes for cyberattackers to exploit.",
-      "whyItMatters": "",
-      "words": 145,
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/10/detect-and-disrupt-ai-themed-attacks-with-microsoft-defender/",
-      "source": "Microsoft Security Blog",
-      "sourceSite": "microsoft.com",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/09/Fig2-ChatGPT.jpg",
-      "published": "2026-09-10T16:00:00.000Z",
-      "capturedAt": "2026-09-11T03:26:38.820Z",
-      "tags": [
-        "Ransomware",
-        "Malware",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "014ogdr",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Slack can now vibe-code interactive charts and reports inside chats",
-      "brief": "You can ask Slackbot to build a tool for you by just describing it. You can ask Slackbot to build a tool for you by just describing it. A new feature coming to Slack will allow you to build interactive reports, polls, dashboards, presentations, microsites, and other tools directly inside a chat. With Slackforce Surfaces , you can describe to Slackbot what you need, and it will use AI to gather information from relevant conversations and connected apps, like Google Drive or Salesforce, to create it. Once Slackbot creates a Surface, you can share it with colleagues and pin it to channels, allowing other people to view it, interact with it, and leave comments. In one example shared by Slack, a user asks Slackbot for help creating an arcade-themed visualization of AI token usage.",
-      "whyItMatters": "",
-      "words": 134,
-      "url": "https://www.theverge.com/tech/989853/slackforce-surfaces-launch",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/IMG_2464.png?quality=90&strip=all&crop=0%2C9.8234763765205%2C100%2C80.353047246959&w=1200",
-      "published": "2026-09-10T21:25:21.000Z",
-      "capturedAt": "2026-09-11T03:26:35.072Z",
-      "tags": [],
       "rewritten": false
     }
   ]
