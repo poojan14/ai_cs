@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-06T02:06:08.661Z",
+  "updatedAt": "2026-12-06T11:28:51.487Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0nsxrfv",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Greece takes tax portal offline after cyberattack on government systems",
+      "brief": "S. S. S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog Greece took its tax portal offline on Saturday afternoon, and the reason goes beyond a routine upgrade. The BBC reports that the site, which residents use to manage tax payments, stayed down for nearly three hours. ” states BBC . ”",
+      "whyItMatters": "",
+      "words": 60,
+      "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2022/08/greece.jpg",
+      "published": "2026-12-06T05:49:22.000Z",
+      "capturedAt": "2026-12-06T11:28:51.487Z",
+      "tags": [
+        "Hack",
+        "Exploit",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0xzbxef",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "brief": "Amazon has released Chronos-3 , the third generation of its open time series foundation model family. Chronos-3 is a zero-shot forecasting model from Amazon that reads plain-text notes about future events. A written note about an Easter holiday can now shift an electricity demand forecast. Developers no longer need to hand-build a covariate for every event their history never saw. 5B parameters. Chronos-3 is an encoder-only transformer . It splits a series into patches. It then predicts quantiles for many future steps at once, with no autoregressive sampling. Each layer combines attention over time with group attention across related series and covariates. The model handles univariate, multivariate and covariate-informed forecasting zero-shot. 999, up from 21 in Chronos-2. Quantiles cannot cross by construction. 3 billion downloads on Hugging Face.",
+      "whyItMatters": "",
+      "words": 128,
+      "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "",
+      "published": "2026-12-06T04:15:25.000Z",
+      "capturedAt": "2026-12-06T11:28:49.856Z",
+      "tags": [
+        "Model",
+        "Claude",
+        "Inference"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1vwvd06",
       "channel": "sec",
@@ -12787,49 +12831,6 @@
       "published": "2026-09-11T20:44:02.000Z",
       "capturedAt": "2026-09-12T03:32:07.604Z",
       "tags": [],
-      "rewritten": false
-    },
-    {
-      "id": "03ch8i9",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "The AI Supply Chain Has a Security Problem, and Much of It Is Sitting on the Open Internet",
-      "brief": "S. S. 8 Million Users Offered for Sale After WIRED Leak Running AI locally is supposed to give organizations more control. Models, prompts and documents stay on infrastructure they manage instead of being sent to a third-party cloud. But that advantage disappears quickly when the infrastructure itself is exposed to the public internet. A new study from Mysterium VPN offers a useful snapshot of the problem. The researchers found 36,769 self-hosted AI endpoints across model servers, agent-building platforms and vector stores that were reachable and identifiable through a public internet scanning index. ” reads Mysterium VPN’s report . ”",
-      "whyItMatters": "",
-      "words": 99,
-      "url": "https://securityaffairs.com/198898/ai/the-ai-supply-chain-has-a-security-problem-and-much-of-it-is-sitting-on-the-open-internet.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-33.png?resize=1024%2C616&ssl=1",
-      "published": "2026-09-11T17:27:25.000Z",
-      "capturedAt": "2026-09-11T23:01:45.825Z",
-      "tags": [
-        "Hack",
-        "Vulnerability",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1kilvnc",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Mecka AI nears $500M valuation in Sequoia-led deal amid rush for robot training data",
-      "brief": "Mecka AI, a startup that collects and analyzes human motion data to train humanoid robots and other robotics, is nearing a new round led by Sequoia Capital at a valuation of about $500 million, according to two people with knowledge of the deal. The new financing comes just three months after Mecka announced that it raised $60 million in a round led by Framework Ventures that included participation from Menlo Ventures, SV Angel, and Kindred Ventures. TechCrunch has not learned the precise size of the new round. The terms of the deal are not final and could still change. Mecka AI didn’t respond to a request for comment. Sequoia declined to comment. Mecka AI was co-founded in 2024 by four entrepreneurs, including Canadians Josh Gao and Mogen Cheng, who previously built a restaurant fintech startup, and Jason Chong, who joined Coinbase after it acquired his crypto exchange.",
-      "whyItMatters": "",
-      "words": 147,
-      "url": "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2082335389.jpg?resize=1200,857",
-      "published": "2026-09-11T22:58:17.000Z",
-      "capturedAt": "2026-09-11T23:01:43.443Z",
-      "tags": [
-        "Robot",
-        "Training Data"
-      ],
       "rewritten": false
     }
   ]
