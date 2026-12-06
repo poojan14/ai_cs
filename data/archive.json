@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-05T19:57:54.054Z",
+  "updatedAt": "2026-12-06T02:06:08.661Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1vwvd06",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "brief": "S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "whyItMatters": "",
+      "words": 33,
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png",
+      "published": "2026-12-05T17:28:53.000Z",
+      "capturedAt": "2026-12-06T02:06:08.661Z",
+      "tags": [
+        "Hack",
+        "Attack",
+        "Data Theft"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "10nvfdj",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "brief": "OpenAI and Anthropic just released a joint statement discussing recent cryptography research that apparently set off alarms at federal security agencies. Earlier this week, the National Security Agency released a statement with other security agencies referencing “recent advancements in Super Intelligence” (the Trump administration’s preferred term for artificial intelligence) that “do not present an immediate and widespread threat” to existing cryptography. ” Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle then released a brief statement of their own, declaring that they “strongly support” the Trump administration’s guidance and saying they are working to “accelerate the transition” to post-quantum cryptography.",
+      "whyItMatters": "",
+      "words": 101,
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch — AI",
+      "sourceSite": "techcrunch.com",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "published": "2026-12-05T20:22:40.000Z",
+      "capturedAt": "2026-12-06T02:06:07.162Z",
+      "tags": [
+        "Openai",
+        "Anthropic"
+      ],
+      "rewritten": false
+    },
     {
       "id": "11riyjd",
       "channel": "sec",
@@ -12786,49 +12829,6 @@
       "tags": [
         "Robot",
         "Training Data"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "19q0gnm",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Claude Used to Automate Exploitation and Data Theft Across Multiple Victims",
-      "brief": "Anthropic has warned that cybercriminals and state-sponsored hackers alike are using its Claude models for cyber attacks, weapons design, propaganda, and mass surveillance between December 2025 and August 2026. The threat actors, which the artificial intelligence (AI) company has branded Generative Threat Groups (GTGs), span state-sponsored groups, financially motivated criminals, commercial",
-      "whyItMatters": "",
-      "words": 51,
-      "url": "https://thehackernews.com/2026/09/claude-used-to-automate-exploitation.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG0iCBQ4Eqxn0QOtvYZSysksPzr5fT0m8aLqNTa0a7Gcz3A5ikRt1oAenJwzo8rxcLERq54SNLtRvkYXKMTo0nMOmV8pWh4It3T0vP7q4J5Z23tdDkbBf3j7v317S7sQbBBbN6j6MuHusofo3qcbm2Y3DWT76gHp4Z1_En2QnJMCyEpvCo1sCcXoRZVw5-/s1600/claudeai.jpg",
-      "published": "2026-09-11T14:29:47.000Z",
-      "capturedAt": "2026-09-11T20:35:52.273Z",
-      "tags": [
-        "Hack",
-        "Exploit",
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0aw86gl",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Roundtables: Will AI really kill us all?",
-      "brief": "Employees at the world's leading AI labs are saying there's a real possibility that advanced AI could destroy humanity. Are they right? Or is this more scaremongering and hype? Join MIT Technology Review executive editor Niall Firth for a conversation with senior AI editor Will Douglas Heaven and AI reporter Grace Huckins unpacking AI extinction fears: where they come from, whether they hold any water, and, if so, what we should do. It makes it easy to trick them into doing things they shouldn’t, such as telling you how to sabotage an aircraft’s navigation system. AI doesn’t just learn stereotypes from its training. It can cook up new ones, too. The misbehavior is called reward hacking. This is what you need to know. AI agents are not yet creative enough to carry out genuinely innovative open-ended AI research, it seems. Discover special offers, top stories, upcoming events, and more.",
-      "whyItMatters": "",
-      "words": 149,
-      "url": "https://www.technologyreview.com/2026/09/11/1143936/roundtables-will-ai-really-kill-us-all/",
-      "source": "MIT Technology Review — AI",
-      "sourceSite": "technologyreview.com",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/September.26_Roundtables-Assets.png?resize=1200,600",
-      "published": "2026-09-11T20:05:06.000Z",
-      "capturedAt": "2026-09-11T20:35:50.782Z",
-      "tags": [
-        "Openai",
-        "Agent"
       ],
       "rewritten": false
     }
