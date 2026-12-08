@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-07T12:47:50.072Z",
+  "updatedAt": "2026-12-08T04:01:09.704Z",
   "count": 600,
   "stories": [
+    {
+      "id": "15gbcjp",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "brief": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+      "whyItMatters": "",
+      "words": 20,
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "source": "Dark Reading",
+      "sourceSite": "darkreading.com",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
+      "published": "2026-12-07T15:55:18.000Z",
+      "capturedAt": "2026-12-08T04:01:09.704Z",
+      "tags": [
+        "Vulnerability",
+        "Exploit",
+        "Patch"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "17yvjjo",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "brief": "Your browser doesn't support HTML5 video. Here is a link to the video instead. Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta and Paris. NVIDIA is hosting events showcasing new models and tools for agents. The first live demonstration of NVIDIA Nemotron-Labs-Sigma reveals a new approach to text generation that unlocks speed for agents, while a workshop on NeMo User Sim features new ways to test them. And NVIDIA researchers won an award for best paper at NeurIPS for Nemotron-Cascade , a family of open reasoning models.",
+      "whyItMatters": "",
+      "words": 134,
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Blog",
+      "sourceSite": "blogs.nvidia.com",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+      "published": "2026-12-07T22:09:17.000Z",
+      "capturedAt": "2026-12-08T04:01:08.333Z",
+      "tags": [
+        "Machine Learning",
+        "Model",
+        "Agent"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0lt6t10",
       "channel": "sec",
@@ -12793,49 +12837,6 @@
       "tags": [
         "Openai",
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "13u5v27",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Anthropic: AI Misuse Is Entering a New Phase: From Cybercrime to Surveillance, Propaganda and Weapons",
-      "brief": "S. S. 8 Million Users Offered for Sale After WIRED Leak Artificial intelligence (AI) is becoming more than a tool for people who want to do something malicious. It is increasingly becoming part of the operational machinery itself. That is the main message emerging from Anthropic ‘s latest Threat Intelligence report, which examines malicious activity identified and disrupted between December 2025 and August 2026. The cases cover cyber operations, influence campaigns, surveillance, fraud, biological research, conventional weapons and attempts to extract the capabilities of frontier AI models. The report makes an important distinction from the usual discussion about AI-powered hacking. The biggest change may not be that AI can discover a new vulnerability or write malware. It is that models can now contribute across almost the entire attack chain, from reconnaissance and tool development to exploitation, credential theft, data processing and exfiltration.",
-      "whyItMatters": "",
-      "words": 142,
-      "url": "https://securityaffairs.com/198905/ai/anthropic-ai-misuse-is-entering-a-new-phase-from-cybercrime-to-surveillance-propaganda-and-weapons.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://securityaffairs.com/wp-content/uploads/2026/02/Anthropic-Claude-Code-Security.png",
-      "published": "2026-09-12T16:46:56.000Z",
-      "capturedAt": "2026-09-12T20:16:38.529Z",
-      "tags": [
-        "Breach",
-        "Hack",
-        "Malware"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0v89a7f",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Anthropic CEO outlines plan to slow AI development",
-      "brief": "We’ve been seeing increasingly dire warnings from AI researchers about the dangers of artificial intelligence, and even comments from OpenAI CEO Sam Altman that it may be time to “pace” AI development. But what would that actually look like? In a new blog post , Anthropic CEO Dario Amodei not only echoed the call to “pace the frontier,” but also outlined three broad strategies for doing so. And he said Anthropic is “unilaterally committing” to one of them, with Altman chiming in to say OpenAI will follow suit. The debate over AI safety and alignment intensified this week after researcher Jacob Coxon wrote that he’s resigning from Anthropic over concerns that the leading AI companies are “gambling with our lives” while the people building the technology “earnestly believe it could kill us all by the end of the decade,” a claim repeated by others at Anthropic .",
-      "whyItMatters": "",
-      "words": 147,
-      "url": "https://techcrunch.com/2026/09/12/anthropic-ceo-outlines-plan-to-pace-the-frontier/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/Dario-Amodei-Anthropic-1.jpg?w=1024",
-      "published": "2026-09-12T19:34:44.000Z",
-      "capturedAt": "2026-09-12T20:16:36.832Z",
-      "tags": [
-        "Openai",
-        "Anthropic"
       ],
       "rewritten": false
     }
