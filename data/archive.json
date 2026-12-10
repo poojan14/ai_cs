@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-09T20:06:13.337Z",
+  "updatedAt": "2026-12-10T09:13:38.070Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1c4481y",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "brief": "NET vulnerability (dubbed NemesIIS ) in widespread attacks hours after Microsoft released security patches on Tuesday. NET Framework and Microsoft's Internet Information Services (IIS) web server. NET enabled is vulnerable out of the box, even when only hosting a default IIS page. NET Framework that allows runtime compilation. Successful exploitation could allow the attacker to execute code with the permissions of the affected web application. User interaction is not required,\" Microsoft explains . NET.",
+      "whyItMatters": "",
+      "words": 74,
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "sourceSite": "bleepingcomputer.com",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg",
+      "published": "2026-12-10T07:35:31.000Z",
+      "capturedAt": "2026-12-10T09:13:38.070Z",
+      "tags": [
+        "Vulnerability",
+        "Exploit",
+        "Patch"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0zgvquj",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "brief": "Images for download on the MIT News office website are made available to non-commercial entities, press and the general public under a Creative Commons Attribution Non-Commercial No Derivatives license . You may not alter the images provided, other than to crop them to size. \" A new system enables large language models (LLMs) to more effectively solve complicated, real-world problems, by helping the model choose the right tool for the task at hand. For instance, while an LLM may use textual reasoning for some tasks, like generating document summaries, it could more effectively tackle others, like multistep robot planning tasks, using a specialized optimization solver.",
+      "whyItMatters": "",
+      "words": 105,
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+      "source": "MIT News — AI",
+      "sourceSite": "news.mit.edu",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AlgoPilot-01-press.jpg?itok=1ZQNmnB0",
+      "published": "2026-12-10T05:00:00.000Z",
+      "capturedAt": "2026-12-10T09:13:36.222Z",
+      "tags": [
+        "Model",
+        "Neural",
+        "Robot"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0add1we",
       "channel": "sec",
@@ -12792,49 +12836,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK466_ELECTION_2024_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
       "published": "2026-09-13T19:41:48.000Z",
       "capturedAt": "2026-09-13T20:26:00.368Z",
-      "tags": [
-        "Openai",
-        "Anthropic"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1x0blji",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Hackers exploit Tencent app flaw to deploy GrayRabbit malware",
-      "brief": "Threat actors linked to a China-aligned espionage group are exploiting a critical vulnerability (CVE-2026-51990) in Tencent’s Sogou Input Method for Windows to deploy the GrayRabbit backdoor. Researchers at cybersecurity company Gen Digital warn that the security issue is a one-click remote code execution (RCE) flaw. \"We observed this vulnerability actively exploited in the wild by the UNC3569 threat group to deploy the GRAYRABBIT backdoor through a crafted link,\" Gen Threat Labs says . Sogou Input Method is a popular Windows application that lets users type Chinese characters using a standard keyboard and also offers a custom link handler and a built-in web browser using an outdated Chromium engine. Developed by Chinese tech giant Tencent, Sogou Input Method reportedly has hundreds of millions of installations in China. exe executable without validating them.",
-      "whyItMatters": "",
-      "words": 131,
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-tencent-app-flaw-to-deploy-grayrabbit-malware/",
-      "source": "BleepingComputer",
-      "sourceSite": "bleepingcomputer.com",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/09/11/rabbit.jpg",
-      "published": "2026-09-13T14:26:32.000Z",
-      "capturedAt": "2026-09-13T15:44:33.822Z",
-      "tags": [
-        "Hack",
-        "Malware",
-        "Vulnerability"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0h1vszg",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Trump's former AI czar tells Anthropic and OpenAI to slow down, and to stop asking for anything in return - The Next Web",
-      "brief": "Trump's former AI czar tells Anthropic and OpenAI to slow down, and to stop asking for anything in return The Next Web",
-      "whyItMatters": "",
-      "words": 22,
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91WDR0Z2p3WUNENW12QVlBNFNpb3hrZVQ2UHN1SFAzdnBBYW4zS2luMnEwZE1nUTdiSmNaSVlEUUUtSUYwVFJqeU1DUVNJWHUwZDZIOHBvWi1jTnJxelZFaEVRTXNVNEtkN21HWkVYTQ",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-09-13T15:31:49.000Z",
-      "capturedAt": "2026-09-13T15:44:32.094Z",
       "tags": [
         "Openai",
         "Anthropic"
