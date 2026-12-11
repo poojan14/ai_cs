@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-10T09:13:38.070Z",
+  "updatedAt": "2026-12-11T05:25:58.195Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1la8ifw",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "brief": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. 1), is a case of remote code execution arising from improper resolution of path equivalence. NET Forms",
+      "whyItMatters": "",
+      "words": 40,
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
+      "published": "2026-12-11T05:03:54.000Z",
+      "capturedAt": "2026-12-11T05:25:58.195Z",
+      "tags": [
+        "Vulnerability",
+        "Exploit",
+        "Patch"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1r97eh8",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+      "brief": "Sakana AI has released AutoSim , an open-source system in which coding agents write physics simulators from observed data. Sakana AI AutoSim returns executable simulation code instead of a neural network. The equations, parameters and assumptions stay in plain view. For developers building scientific models, the output is a simulator you can run, audit and edit. The paper reports the lowest final-step error on 9 of 20 physical datasets. com chrome extension . TL;DR Size: AutoSim drives your own coding agent. Each paper search had a 30-iteration budget and used a median 90M provider-counted tokens. Runs on: CPU. Paper searches took a median 10 hours on 8 CPU cores. 14 . Performance: Strongest on long rollouts. Weaker at short horizons and on real measurements. Best: Lowest final-step error on 9 of 20 datasets, versus 6 for ShinkaEvolve and 3 for DISCO.",
+      "whyItMatters": "",
+      "words": 141,
+      "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "",
+      "published": "2026-12-11T03:32:19.000Z",
+      "capturedAt": "2026-12-11T05:25:57.116Z",
+      "tags": [
+        "Model",
+        "Claude",
+        "Gemini"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1c4481y",
       "channel": "sec",
@@ -12797,49 +12841,6 @@
       "published": "2026-09-13T19:40:15.000Z",
       "capturedAt": "2026-09-13T22:56:34.495Z",
       "tags": [],
-      "rewritten": false
-    },
-    {
-      "id": "1ajo4gg",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Security Affairs newsletter Round 594 by Pierluigi Paganini – INTERNATIONAL EDITION",
-      "brief": "S. S. CISA adds Microsoft Windows, N-able N-central, and Adobe flaws to its Known Exploited Vulnerabilities catalog Critical vulnerabilities in MikroTik RouterOS are being actively exploited. S. AI Companies AI could kill all humans in next decade, warn experts: but how seriously should we take them?",
-      "whyItMatters": "",
-      "words": 46,
-      "url": "https://securityaffairs.com/198957/security/security-affairs-newsletter-round-594-by-pierluigi-paganini-international-edition.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://securityaffairs.com/wp-content/uploads/2015/03/newsletter.png",
-      "published": "2026-09-13T14:23:47.000Z",
-      "capturedAt": "2026-09-13T20:26:02.242Z",
-      "tags": [
-        "Breach",
-        "Hack",
-        "Ransomware"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1fx5si8",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Trump and Mike Johnson think the AI industry is overreacting",
-      "brief": "The Republicans fear slowing down AI development could give China the edge. The Republicans fear slowing down AI development could give China the edge. Yesterday, Anthropic CEO Dario Amodei published a lengthy open letter saying it was time to “pace the frontier” and slow down AI development. OpenAI’s Sam Altman and Elon Musk both agreed, publicly voicing their support on X. Even Alphabet’s Demis Hassabis offered tentative support for Amodei’s proposal. Donald Trump and House Speaker Mike Johnson, however, seem to think the AI executives are being overreactive and fear that a pause could lead to China outpacing the US in the AI race. According to the Financial Times , Trump said “Look, we’re leading China in AI ... ” He urged people not to panic. ”",
-      "whyItMatters": "",
-      "words": 127,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/994441/trump-mike-johnson-ai-industry-overreacting",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK466_ELECTION_2024_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "published": "2026-09-13T19:41:48.000Z",
-      "capturedAt": "2026-09-13T20:26:00.368Z",
-      "tags": [
-        "Openai",
-        "Anthropic"
-      ],
       "rewritten": false
     }
   ]
