@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-11T05:25:58.195Z",
+  "updatedAt": "2026-12-11T22:57:47.603Z",
   "count": 600,
   "stories": [
+    {
+      "id": "09aqpr5",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
+      "brief": "NET Framework, and CVE-2026-105519, a separate critical vulnerability affecting Internet Information Services (IIS). NET Framework. Microsoft released the patch for the vulnerability in its December 8, 2026 security updates. CVE-2026-105519 is a vulnerability in Internet Information Service (IIS) that can allow an unauthenticated attacker to bypass application access restrictions and, in some configurations, achieve RCE. Microsoft released the patch in an out-of-band (OOB) update on December 10, 2026. Microsoft Threat Intelligence analysts directly observed the use of ARTEX , an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks. AOFs combine vulnerability scanning, exploitation, and post-breach activity into fast, repeatable workflows that can adapt when initial attempts fail. Given the growing use of AOFs and their capacity to conduct mass exploitation quickly, we assess that threat actors are highly likely to use AOFs to similarly accelerate exploitation of CVE-2026-105519.",
+      "whyItMatters": "",
+      "words": 145,
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source": "Microsoft Security Blog",
+      "sourceSite": "microsoft.com",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-20.webp",
+      "published": "2026-12-11T21:40:18.000Z",
+      "capturedAt": "2026-12-11T22:57:47.603Z",
+      "tags": [
+        "Breach",
+        "Malware",
+        "Vulnerability"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "109yn2l",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Why dim software factories are the way forward",
+      "brief": "Human review can’t keep up with agents. A dim factory puts people where they matter and builds confidence in what ships. In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it.",
+      "whyItMatters": "",
+      "words": 143,
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review — AI",
+      "sourceSite": "technologyreview.com",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+      "published": "2026-12-11T18:23:07.000Z",
+      "capturedAt": "2026-12-11T22:57:44.639Z",
+      "tags": [
+        "Model",
+        "Agent"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1la8ifw",
       "channel": "sec",
@@ -12803,44 +12846,6 @@
       "tags": [
         "Artificial Intelligence"
       ],
-      "rewritten": false
-    },
-    {
-      "id": "1x2np93",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Thorough reorganization at NSA will create five 'mission centers,' including cyber and AI",
-      "brief": "The National Security Agency is undertaking a fast and far-reaching reorganization in a bid to get the unique intelligence it gathers to real-world battlefields faster, according to multiple sources familiar with the matter. In place of existing directorates, the largest electronic spy agency in the world will be recast into five “mission centers” devoted to China, cybersecurity, artificial intelligence, combat support and global intelligence, these people, who spoke on the condition of anonymity, told Recorded Future News. The Washington Post first reported the ongoing rearrangement. Army Gen. S. Cyber Command, shared the changes to the spy agency’s workforce earlier this month, starting a 30-day clock to implement them. However, some major details have yet to be worked out.",
-      "whyItMatters": "",
-      "words": 118,
-      "url": "https://therecord.media/nsa-reorganization-five-mission-centers",
-      "source": "The Record",
-      "sourceSite": "therecord.media",
-      "image": "http://cms.therecord.media/uploads/9646631_b214aa9c7c.jpg",
-      "published": "2026-09-13T21:36:00.000Z",
-      "capturedAt": "2026-09-13T22:56:36.488Z",
-      "tags": [
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0w4ifpf",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "What’s behind the AI industry’s latest warnings of doom?",
-      "brief": "The AI industry seems to be having its loudest debate yet about whether its technology poses an existential threat to humanity. ” On the latest episode of TechCrunch’s Equity podcast , Kirsten Korosec, Sean O’Kane, and I discussed the latest apocalyptic warnings. I tried to articulate why I’m skeptical of many AI doomer narratives, while Kirsten asked if this was “just a weird way of flexing to show how far advanced their company’s AI model is,” particularly as these companies prepare to go public.",
-      "whyItMatters": "",
-      "words": 84,
-      "url": "https://techcrunch.com/2026/09/13/whats-behind-the-ai-industrys-latest-warnings-of-doom/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2233466982.jpg?resize=1200,821",
-      "published": "2026-09-13T19:40:15.000Z",
-      "capturedAt": "2026-09-13T22:56:34.495Z",
-      "tags": [],
       "rewritten": false
     }
   ]
