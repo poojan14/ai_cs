@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-13T05:50:03.364Z",
+  "updatedAt": "2026-12-13T20:59:35.622Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0m7iya1",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "brief": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "whyItMatters": "",
+      "words": 55,
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg",
+      "published": "2026-12-13T06:14:43.000Z",
+      "capturedAt": "2026-12-13T20:59:35.622Z",
+      "tags": [
+        "Hack",
+        "Phishing",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0704txs",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Claude users’ biggest request is AI safety",
+      "brief": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company. That’s a lot of participants — Anthropic described this as “the largest qualitative study ever conducted” — but the results probably aren’t representative of the general population, since the answers only come from Anthropic’s user base. “We ran the study on Claude and Claude Code, so we could only draw from people on our platforms, who aren’t a representative sample of the public,” the company acknowledged. ”",
+      "whyItMatters": "",
+      "words": 100,
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch — AI",
+      "sourceSite": "techcrunch.com",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "published": "2026-12-13T19:33:17.000Z",
+      "capturedAt": "2026-12-13T20:59:34.287Z",
+      "tags": [
+        "Anthropic",
+        "Claude"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0cqzvm6",
       "channel": "sec",
@@ -12801,50 +12844,6 @@
       "capturedAt": "2026-09-14T23:42:16.028Z",
       "tags": [
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "10ism9c",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Pro-Ukraine Hacking Cat group deploying new malware against Russian targets",
-      "brief": "Researchers have uncovered new hacking tools used by the pro-Ukraine hacktivist group Hacking Cat, which has evolved from carrying out website defacements and data leaks to more sophisticated and destructive attacks on Russian targets. The group often works alongside other Ukraine-linked hackers and uses a wide range of custom-built tools, making it “significantly more difficult” to attribute individual attacks to a specific threat actor, Russian cybersecurity firm Kaspersky said in a recent report . Hacking Cat has been attacking Russian organizations since around February 2024, and by the summer of 2025 began shifting toward operations designed to encrypt and destroy data. monkey” extension to affected files. In some attacks, the hackers exploited vulnerabilities in Microsoft Exchange servers to gain an initial foothold before deploying Gorilla RAT. The custom tool can tunnel network traffic, allowing attackers to remotely access systems inside a victim’s network.",
-      "whyItMatters": "",
-      "words": 143,
-      "url": "https://therecord.media/ukraine-malware-russia-ransomware",
-      "source": "The Record",
-      "sourceSite": "therecord.media",
-      "image": "http://cms.therecord.media/uploads/2022_02_ukraine_flag_dark_9bf108fc0e.jpg",
-      "published": "2026-09-14T16:15:00.000Z",
-      "capturedAt": "2026-09-14T19:44:32.015Z",
-      "tags": [
-        "Hack",
-        "Malware",
-        "Attack"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "129ypah",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "The AI industry has taken a doomer turn. What now?",
-      "brief": "In the aftermath of a cyberattack carried out by a swarm of OpenAI agents, the heads of top labs agree they need to slow down. But they won't open up. This weekend, Dario Amodei, CEO of Anthropic, posted an essay calling for a brake on the pace of development of LLMs . Amodei cites the looming dangers he sees from the technology, from its use in cyberattacks and bioterrorism to its potential to wreck the economy. The heads of the other three top US AI labs—OpenAI CEO Sam Altman, Google DeepMind chairman Demis Hassabis, and SpaceXAI CEO Elon Musk—voiced their support. “Dario is right,” Musk wrote on X .",
-      "whyItMatters": "",
-      "words": 109,
-      "url": "https://www.technologyreview.com/2026/09/14/1144048/the-ai-industry-has-taken-a-doomer-turn-what-now/",
-      "source": "MIT Technology Review — AI",
-      "sourceSite": "technologyreview.com",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/260911_AIAlgo.jpg?resize=1200,600",
-      "published": "2026-09-14T17:54:22.000Z",
-      "capturedAt": "2026-09-14T19:44:28.624Z",
-      "tags": [
-        "Model",
-        "Openai",
-        "Anthropic"
       ],
       "rewritten": false
     }
