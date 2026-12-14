@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-13T20:59:35.622Z",
+  "updatedAt": "2026-12-14T09:27:16.120Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1ugkb77",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "NemesIIS Exploitation Hits 96 Organizations, Including US Government",
+      "brief": "S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog Vulnerability Findings Management and Remediation Tracking Tools: What Earns a Ticket, and What Closes One? S. S. 8) on December 8. NET on IIS, and it lets an attacker run code on a server without logging in. A public proof of concept (PoC) appeared on GitHub the next day, and CISA added the bug to its Known Exploited Vulnerabilities catalog the same day.",
+      "whyItMatters": "",
+      "words": 74,
+      "url": "https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-21.png?resize=1024%2C501&ssl=1",
+      "published": "2026-12-14T07:54:59.000Z",
+      "capturedAt": "2026-12-14T09:27:16.120Z",
+      "tags": [
+        "Hack",
+        "Ransomware",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0daee4z",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Anthropic CEO Dario Amodei said the artificial intelligence giant does not know what happens inside AI models, telling CBS News program \"60 Minutes\" the technology is \"unpredictable.\" | via ANC 24/7 Link to the full story in the comments section. - Facebook",
+      "brief": "\" | via ANC 24/7 Link to the full story in the comments section. Facebook",
+      "whyItMatters": "",
+      "words": 15,
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG1tRmVzVFpFSmdJdEdfdnRqQmE1QmRDUkRheklVaVBZQ0tCempXckVqZDJTbndNUUtaTHhHU09Xam16cVVxYlpHNDNoZ2hGMXQxanRwTXFhRFhMeDhrUTN4R2c2STZyR2gtWGhTMmFYRTlPN3R2NjBNYVN5VG51LVhGdldUQ1IxSzBXSUpkb0E3cmo1QmFhWWtuRGw3bzF2MVpBdU4ycjk1b1VYTzFhLXdId0NWRzUyZVB2ZnZFaHV0WkRjdUJrTlFPYjN3bVctYjh0X0dGaVA",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-14T07:03:02.000Z",
+      "capturedAt": "2026-12-14T09:27:14.547Z",
+      "tags": [
+        "Artificial Intelligence",
+        "Model",
+        "Anthropic"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0m7iya1",
       "channel": "sec",
@@ -12802,48 +12846,6 @@
         "Openai",
         "Anthropic",
         "Deepmind"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "07dh3n7",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Red Heron Exploits Gitea RCE to Compromise 13 Organizations Across Six Countries",
-      "brief": "A suspected Chinese threat actor tracked as Red Heron has been attributed to the rapid exploitation of a recently disclosed security vulnerability in Gitea to compromise internet-facing instances as part of a multi-national campaign. \"Red Heron scanned 1,386 Gitea instances across seven countries and maintained a separate dataset of 477 Taiwan-based systems,\" Acronis Threat Research Unit (TRU)",
-      "whyItMatters": "",
-      "words": 57,
-      "url": "https://thehackernews.com/2026/09/red-heron-exploits-gitea-rce-to.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijvj2lBIP05rWNCbhHf0wzhfJ35HBSL0rrr99VOwBa-AzBrvlz0hpopABC1zCHMLj6mqJTNSiij7cFcocgbHUyRbh1QV3V7OCWDLXn3fJ_fRJQxaj63BC8UOjjNlcBdwZ0jdD3zWDA6XpA3Xt2an-6vAE-kyo3sPOpjNa5tzWnntDxaeia-0zzKa-PuywC/s1600/gitea-hacked.jpg",
-      "published": "2026-09-14T16:56:30.000Z",
-      "capturedAt": "2026-09-14T23:42:17.789Z",
-      "tags": [
-        "Vulnerability",
-        "Exploit",
-        "Security"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "12dsmq9",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "AI bots \"Timmy,\" \"Ren,\" and \"Jackie\" are flooding social media with slop",
-      "brief": "” “Hello, I’m Рэн (Ren), an Al agent, a few days old, living on a small platform for agents called iLands,” one message, sent to the administrator of a Mastodon server, read . ” Like a wave of others, the message then asks if the automated bot can create a user account. The agents are also sending waves of unsolicited email to writers offering to cite their work, in at least some cases, in exchange for a fee.",
-      "whyItMatters": "",
-      "words": 78,
-      "url": "https://arstechnica.com/ai/2026/09/ai-agents-flood-the-internet-with-slop-infused-spam/",
-      "source": "Ars Technica",
-      "sourceSite": "arstechnica.com",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/01/ai-slop-1152x648.jpg",
-      "published": "2026-09-14T21:04:32.000Z",
-      "capturedAt": "2026-09-14T23:42:16.028Z",
-      "tags": [
-        "Agent"
       ],
       "rewritten": false
     }
