@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-16T16:47:12.859Z",
+  "updatedAt": "2026-12-16T23:48:54.463Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1561vku",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Germany warns Android users of Keenadu malware infections through device pop-ups",
+      "brief": "S. S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog Germany’s BSI cut Keenadu’s control servers and now warns owners of infected Android tablets with a pop-up. The experts warn that only a clean firmware update removes the malware. ” reads the advisory published by BSI. “A pop-up message will appear immediately on the device, providing information about the situation. Those affected should definitely check the BSI website for further instructions. ” Those affected should check the BSI website for further instructions. In this case, the malware is Keenadu. The notification message starts appearing on affected devices on December 16, 2026, and the BSI says it gets no access to the device’s data.",
+      "whyItMatters": "",
+      "words": 115,
+      "url": "https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-26.png?resize=1024%2C570&ssl=1",
+      "published": "2026-12-16T19:15:29.000Z",
+      "capturedAt": "2026-12-16T23:48:54.463Z",
+      "tags": [
+        "Hack",
+        "Malware",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0sgtrvl",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "brief": "The company wants to expand agents’ reach in 2027, even as public safety concerns loom. The company wants to expand agents’ reach in 2027, even as public safety concerns loom. Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech’s development: There was the year of ideation, the year of experimentation, the year of deployment, and — most recently — the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI’s head of core products and platforms, frames the next year as one of streamlining: making it as simple as possible for people to use agentic AI. It’s a strategy that OpenAI and other labs hope will expand their customer bases in 2027, even as public concerns about AI loom.",
+      "whyItMatters": "",
+      "words": 132,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "2026-12-16T16:33:19.000Z",
+      "capturedAt": "2026-12-16T23:48:43.220Z",
+      "tags": [
+        "Openai",
+        "Agent"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1p7y5k6",
       "channel": "sec",
@@ -12803,50 +12846,6 @@
       "tags": [
         "Openai",
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0hbms21",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Black Hat USA 2026 | The 'Breaking' News: The OpenAI–Hugging Face Incident",
-      "brief": "The 'Breaking' News: The OpenAI–Hugging Face Incident - A Technical Reconstruction and Its Implications for AI At this Black Hat USA 2026 talk, OpenAI security engineers and researchers will reconstruct the OpenAI-Hugging Face incident and examine its implications for AI security, cyber resilience, and alignment. Throughout the session, they will share insights that address key topics raised by the Black Hat Review Board, including model safeguards, evaluation and containment practices, defensive use cases for AI, and the broader implications of increasingly autonomous systems for the cybersecurity community. The session will trace the models' attack path, including how frontier models are sandboxed during evaluations, how the models exploited a zero-day vulnerability to gain internet access, and how they identified and leveraged a remote code execution path on Hugging Face infrastructure. Drawing on the joint investigation, the speakers will explain how the activity was detected, contained, and investigated.",
-      "whyItMatters": "",
-      "words": 146,
-      "url": "https://www.darkreading.com/vulnerabilities-threats/bhusa26huggingfacetalk",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt886d5ec4d2c71007/6aa99c49ca8ea7e099dd4980/huggingfacescreenshot.png?width=720&quality=80&disable=upscale",
-      "published": "2026-09-15T19:27:19.000Z",
-      "capturedAt": "2026-09-15T20:56:28.980Z",
-      "tags": [
-        "Hack",
-        "Vulnerability",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0tbj3ik",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "AI Infra Summit: NVIDIA Vera Rubin and DSX Platform Advancements Showcase Energy Efficiencies of Optimizing Tokens Per Watt for AI Factories",
-      "brief": "Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, Tuesday spoke on AI factory efficiency at the AI Infra Summit , the Santa Clara Convention Center event that has morphed into a Coachella of infrastructure tech. Before a packed audience — with more than 8,000 attendees this year, up from 3,500 last year — Buck discussed new collaborations across NVIDIA platforms and more. The news comes as agentic AI is driving a new class of workloads that demand more performance, efficiency and scale from AI infrastructure. NVIDIA addresses that challenge with a full-stack AI factory platform spanning Vera Rubin systems, Dynamo inference software, NeMo libraries and NVIDIA networking — including NVIDIA NVLink for scale-up computing, Spectrum-X Ethernet and ConnectX SuperNICs for connecting thousands of nodes, BlueField-powered context-memory storage and BlueField DPUs for infrastructure security.",
-      "whyItMatters": "",
-      "words": 136,
-      "url": "https://blogs.nvidia.com/blog/ai-infra-summit-vera-rubin-dsx-energy-efficiencies-tokens-per-watt-ai-factories/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/gpu-social-vera-rubin-pod-1920x1080-4983951-1.jpg",
-      "published": "2026-09-15T16:55:40.000Z",
-      "capturedAt": "2026-09-15T20:56:27.716Z",
-      "tags": [
-        "Model",
-        "Agent",
-        "Nvidia"
       ],
       "rewritten": false
     }
