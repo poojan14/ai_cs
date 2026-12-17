@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-17T04:55:33.445Z",
+  "updatedAt": "2026-12-17T12:31:37.389Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1gb1nrp",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+      "brief": "Cybercriminals behind a fraudulent online investment platform are using previously undocumented Android and iOS malware that could allow them to steal money from victims’ cryptocurrency wallets, researchers have found. The malware, dubbed GhostBroker for Android devices and DarkSwordBroker for Apple’s iOS, was distributed through a platform called AuroraEx, which advertised investment opportunities in cryptocurrencies, foreign exchange, commodities and precious metals, according to research by Slovak cybersecurity firm ESET. Researchers believe AuroraEx is likely part of a larger investment scam in which victims are encouraged to invest money but are unable to withdraw it. The invitation-only platform had been around for nearly two years, but its operators only began distributing malicious mobile apps in late October. Users could download the apps directly from AuroraEx’s website rather than through official app stores. The scammers later shut down the web browser version of the platform.",
+      "whyItMatters": "",
+      "words": 142,
+      "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+      "source": "The Record",
+      "sourceSite": "therecord.media",
+      "image": "http://cms.therecord.media/uploads/crypto_mobile_brian_j_tromp_unsplash_a06a23e7ce.jpg",
+      "published": "2026-12-17T10:00:00.000Z",
+      "capturedAt": "2026-12-17T12:31:37.389Z",
+      "tags": [
+        "Malware",
+        "Cyber",
+        "Scam"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1h148ss",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "brief": "AI is being used to solve the hardest math problems and even to improve itself—but it’s also turbocharging cyberattacks. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself . At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed. Here’s what happened in AI in 2026, as captured in 10 charts. Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger.",
+      "whyItMatters": "",
+      "words": 134,
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review — AI",
+      "sourceSite": "technologyreview.com",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+      "published": "2026-12-17T09:40:09.000Z",
+      "capturedAt": "2026-12-17T12:31:35.728Z",
+      "tags": [
+        "Model",
+        "Chatbot",
+        "Openai"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0hr1z0w",
       "channel": "sec",
@@ -12804,49 +12848,6 @@
       "tags": [
         "Artificial Intelligence",
         "Machine Learning"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0gjga9u",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Cyber Op Targets South Korean Media & Automotive Sectors",
-      "brief": "A likely North Korean advanced persistent threat (APT) group used a previously undocumented Linux espionage toolkit to compromise load balancers, gain access to communications, and further exploit networks.",
-      "whyItMatters": "",
-      "words": 28,
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyber-south-korean-media-automotive",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd024a0beb5b45fd6/6aa9b79b31811693de070eeb/dprk-rok-tech-security-QQMinh88-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "published": "2026-09-16T01:00:00.000Z",
-      "capturedAt": "2026-09-16T03:44:21.189Z",
-      "tags": [
-        "Exploit",
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0h3d492",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "‘Now We Can Know Everything and Do Anything,’ Jensen Huang Says at Dreamforce",
-      "brief": "That was the message NVIDIA founder and CEO Jensen Huang brought to Salesforce Dreamforce Tuesday, joining CEO Marc Benioff onstage in an appearance that coincided with the announcement of Koa — Salesforce’s first CRM reasoning model, built on NVIDIA Nemotron 3 Super. Huang didn’t just take the stage. He walked into the crowd — threading through the audience at Moscone Center, mic in hand, with Benioff alongside. “We’re all following you, bro,” Benioff told Huang at one point, drawing applause. “With electricity, we could power everything,” Huang said, tracing the arc of industrial revolutions. “With the internet, you can find anything. ” That arc led directly to the announcement. Salesforce’s first reasoning model was built by post-training NVIDIA Nemotron 3 Super on a proprietary synthetic dataset drawn from nearly three decades of enterprise CRM deployments.",
-      "whyItMatters": "",
-      "words": 135,
-      "url": "https://blogs.nvidia.com/blog/jensen-huang-dreamforce/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/DF26-SF-260915-EL2_6006-1-scaled.jpg",
-      "published": "2026-09-15T22:24:34.000Z",
-      "capturedAt": "2026-09-16T03:44:19.572Z",
-      "tags": [
-        "Artificial Intelligence",
-        "Model",
-        "Agent"
       ],
       "rewritten": false
     }
