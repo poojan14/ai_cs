@@ -1,47 +1,48 @@
 {
-  "generatedAt": "2026-12-17T19:32:30.855Z",
-  "nextUpdateAt": "2026-12-17T22:32:30.855Z",
+  "generatedAt": "2026-12-18T00:15:29.744Z",
+  "nextUpdateAt": "2026-12-18T03:15:29.744Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "0s05g1j",
+      "id": "1va04i5",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "brief": "Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning. From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe.",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "brief": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to respond in real-time, so instead of training it in the cloud, you have to do that on-device, where it takes up many gigabytes (GBs). The likely result is an out-of-memory error. To make training more efficient, engineers have often used a technique called “parameter-efficient fine-tuning” (PEFT). It tweaks only a fraction of a model’s parameters — the values that capture patterns learned when taking in data — under the assumption that fewer updates mean less memory usage. But that’s not exactly the case, according to new research from a team at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Harvard University.",
       "whyItMatters": "",
-      "words": 94,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126",
-      "published": "2026-12-17T18:53:08.000Z",
-      "capturedAt": "2026-12-17T19:32:29.343Z",
+      "words": 127,
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source": "MIT News — AI",
+      "sourceSite": "news.mit.edu",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
+      "published": "2026-12-17T21:00:00.000Z",
+      "capturedAt": "2026-12-18T00:15:29.251Z",
       "tags": [
+        "Artificial Intelligence",
         "Model",
-        "Openai"
+        "Robot"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "09ziufe",
+      "id": "19rsen7",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "brief": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "brief": "In this article A tree becomes visible before it is ready Project Hyenas follows the pointer across the return Logoff waits on one channel KASAN records a four-byte read The patch gives the creator a reference A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it. Insertion and removal used the same lock, but the request lacked its own reference to the entry after unlocking, leading to a use-after-free. The public record for CVE-2026-89788 describes this lifetime issue. The race sounds simple in hindsight.",
       "whyItMatters": "",
-      "words": 71,
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg",
-      "published": "2026-12-17T18:55:47.000Z",
-      "capturedAt": "2026-12-17T19:32:30.855Z",
+      "words": 143,
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "source": "Microsoft Security Blog",
+      "sourceSite": "microsoft.com",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-35.webp",
+      "published": "2026-12-17T21:07:16.000Z",
+      "capturedAt": "2026-12-18T00:15:29.744Z",
       "tags": [
-        "Hack",
-        "Attack"
+        "Patch",
+        "Security"
       ],
       "rewritten": false
     }

@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-17T19:32:30.855Z",
+  "updatedAt": "2026-12-18T00:15:29.744Z",
   "count": 600,
   "stories": [
+    {
+      "id": "19rsen7",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "brief": "In this article A tree becomes visible before it is ready Project Hyenas follows the pointer across the return Logoff waits on one channel KASAN records a four-byte read The patch gives the creator a reference A lock can protect a table without protecting a pointer obtained from it. In the vulnerable code in ksmbd, the Linux kernel’s SMB server, a request to connect to a file share inserted a new entry into the session table under a write lock, then released the lock and started building the reply. Meanwhile, a concurrent logoff could remove and free the entry before the request finished accessing it. Insertion and removal used the same lock, but the request lacked its own reference to the entry after unlocking, leading to a use-after-free. The public record for CVE-2026-89788 describes this lifetime issue. The race sounds simple in hindsight.",
+      "whyItMatters": "",
+      "words": 143,
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "source": "Microsoft Security Blog",
+      "sourceSite": "microsoft.com",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-35.webp",
+      "published": "2026-12-17T21:07:16.000Z",
+      "capturedAt": "2026-12-18T00:15:29.744Z",
+      "tags": [
+        "Patch",
+        "Security"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1va04i5",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "brief": "Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to respond in real-time, so instead of training it in the cloud, you have to do that on-device, where it takes up many gigabytes (GBs). The likely result is an out-of-memory error. To make training more efficient, engineers have often used a technique called “parameter-efficient fine-tuning” (PEFT). It tweaks only a fraction of a model’s parameters — the values that capture patterns learned when taking in data — under the assumption that fewer updates mean less memory usage. But that’s not exactly the case, according to new research from a team at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Harvard University.",
+      "whyItMatters": "",
+      "words": 127,
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "source": "MIT News — AI",
+      "sourceSite": "news.mit.edu",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
+      "published": "2026-12-17T21:00:00.000Z",
+      "capturedAt": "2026-12-18T00:15:29.251Z",
+      "tags": [
+        "Artificial Intelligence",
+        "Model",
+        "Robot"
+      ],
+      "rewritten": false
+    },
     {
       "id": "09ziufe",
       "channel": "sec",
@@ -12803,50 +12846,6 @@
         "Artificial Intelligence",
         "Machine Learning",
         "Model"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1hu1iy8",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Revolut Data Leak May Trace Back to Compromised Italian Government Accounts",
-      "brief": "S. CISA adds Cisco Secure Email Gateway flaw to its Known Exploited Vulnerabilities catalog ENISA: Frontier AI Is Changing the Speed of Cyberattacks. S. CISA adds GitLab, JFrog Artifactory, and ConnectWise ScreenConnect flaws to its Known Exploited Vulnerabilities catalog The Revolut data exposure may be part of a much broader cyber incident involving compromised Italian government infrastructure. Revolut has confirmed that its systems were not breached. Instead, the company received fraudulent requests that appeared to originate from a legitimate Italian government domain. The attackers allegedly abused an authentic institutional communication channel to obtain sensitive information on Revolut customers. it domain. The mailbox was reportedly abused by individuals posing as Italian Postal Police officers.",
-      "whyItMatters": "",
-      "words": 113,
-      "url": "https://securityaffairs.com/199180/data-breach/revolut-data-leak-may-trace-back-to-compromised-italian-government-accounts.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f928.png",
-      "published": "2026-09-16T13:09:22.000Z",
-      "capturedAt": "2026-09-16T16:18:17.952Z",
-      "tags": [
-        "Breach",
-        "Hack",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "01phnym",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "NVIDIA Vera Rubin NVL72 Delivers Leading Performance in MLPerf Inference v6.1 Debut",
-      "brief": "System performance, efficient infrastructure scaling and continuous software optimization are key levers that determine AI inference economics. Higher system performance means more tokens generated, resulting in higher revenue. Efficient scaling means throughput grows proportionally as hardware gets added, requiring fewer resources to serve users at scale. Continuous optimization means generating more value from infrastructure investments. Underlying all three is platform fungibility: the same infrastructure runs any model, any workload, from training to inference, recommender to reasoning, language to video, keeping utilization high. 1 results released today: For organizations making AI infrastructure decisions, performance, scaling efficiency and software velocity are important considerations that determine long-term inference economics. 1 suite: DeepSeek-R1 and Qwen3-VL.",
-      "whyItMatters": "",
-      "words": 111,
-      "url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/mlperf-inference-6-1.png",
-      "published": "2026-09-16T15:00:48.000Z",
-      "capturedAt": "2026-09-16T16:18:16.259Z",
-      "tags": [
-        "Model",
-        "Agent",
-        "Nvidia"
       ],
       "rewritten": false
     }
