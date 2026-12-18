@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-18T09:13:15.606Z",
+  "updatedAt": "2026-12-18T17:27:46.574Z",
   "count": 600,
   "stories": [
+    {
+      "id": "09wrwwr",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "brief": "Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change? On December 2, 2026, the National Security Agency (NSA) urged owners, operators, and vendors of National Security Systems to accelerate their transition to post-quantum cryptography. Its accompanying advisory, Immediate Actions to Push Toward Post-Quantum , begins with visibility: identify where cryptography is used and use that inventory to prioritize remediation. 1,2 Similarly, Microsoft accelerated the Microsoft Quantum Safe Program (QSP) timeline transitioning our own products and services to PQC . We have enhanced MDASH capabilities to help security and engineering teams take that first step in their source code. 0 interim baseline and turns them into code-level findings with supporting context and remediation guidance. It helps connect a migration priority to the place where an engineer can act.",
+      "whyItMatters": "",
+      "words": 139,
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "source": "Microsoft Security Blog",
+      "sourceSite": "microsoft.com",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.webp",
+      "published": "2026-12-18T17:00:00.000Z",
+      "capturedAt": "2026-12-18T17:27:46.574Z",
+      "tags": [
+        "Vulnerability",
+        "Exploit",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "09brigp",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "brief": "Images for download on the MIT News office website are made available to non-commercial entities, press and the general public under a Creative Commons Attribution Non-Commercial No Derivatives license . You may not alter the images provided, other than to crop them to size. \" To study the function of microbes, scientists often isolate them in a lab and see how they behave under different conditions. But microbes rarely exist in isolation in nature. A single droplet of ocean water or a swab from your skin will produce hundreds to thousands of different microbial strains, which act differently in a community than they do alone. Concerto Biosciences, a startup founded by MIT alumni, is trying to tap into the power of microbial interactions to create a slate of high-performing products, from treatments for eczema and yeast infections to healthier food additives.",
+      "whyItMatters": "",
+      "words": 141,
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "source": "MIT News — AI",
+      "sourceSite": "news.mit.edu",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
+      "published": "2026-12-18T16:00:00.000Z",
+      "capturedAt": "2026-12-18T17:27:45.487Z",
+      "tags": [
+        "Machine Learning",
+        "Model"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0ln9vo1",
       "channel": "sec",
@@ -12807,46 +12850,6 @@
       "tags": [
         "Agent"
       ],
-      "rewritten": false
-    },
-    {
-      "id": "03bae1c",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "BambooToken: The Malware That Speaks MQTT to Stay Under the Radar",
-      "brief": "S. CISA adds Cisco Secure Email Gateway flaw to its Known Exploited Vulnerabilities catalog ENISA: Frontier AI Is Changing the Speed of Cyberattacks. S. CISA adds GitLab, JFrog Artifactory, and ConnectWise ScreenConnect flaws to its Known Exploited Vulnerabilities catalog BambooToken is a new malware family that uses MQTT, a lightweight messaging protocol commonly found in smart devices and industrial systems, to quietly control infected Windows and Linux machines. Most malware connects directly to a command-and-control server to receive instructions. BambooToken takes a different approach. It uses MQTT to exchange commands through a broker, making the communication less direct and potentially harder to detect. Researchers found that the malware has been used to control compromised Windows and Linux systems and has been active since at least 2023. ” reads the Lumen report . ”",
-      "whyItMatters": "",
-      "words": 133,
-      "url": "https://securityaffairs.com/199205/malware/bambootoken-the-malware-that-speaks-mqtt-to-stay-under-the-radar.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-44.png?resize=769%2C550&ssl=1",
-      "published": "2026-09-16T20:20:36.000Z",
-      "capturedAt": "2026-09-16T23:36:40.730Z",
-      "tags": [
-        "Hack",
-        "Malware",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1ivzixh",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Nonprofit that tracks meteors taken down by \"critical blow\" from a cyberattack",
-      "brief": "Group plans to be largely out of commission for several weeks. The International Meteor Organization, the nonprofit that coordinates and publishes amateur and professional observations of meteor phenomena, said its infrastructure has suffered a “critical blow” from a cyberattack. “We recently suffered a cyberattack that dealt a critical blow to aging infrastructure, taking much of our site offline,” a static page on its website on Wednesday said. ” In the meantime, the IMO said it’s prioritizing the reporting of fireball observations, which can be reported here . The organization is also providing some information on its Facebook page. The IMO has helped forge unified standards for reporting meteor observations. Its databases of reported meteor and fireball observations—made up of text, photos, and videos—are also considered essential by many in the field. The IMO also publishes the bimonthly WGN journal, which in English is short for Working Group News.",
-      "whyItMatters": "",
-      "words": 148,
-      "url": "https://arstechnica.com/security/2026/09/nonprofit-that-tracks-meteors-taken-down-by-critical-blow-from-a-cyberattack/",
-      "source": "Ars Technica",
-      "sourceSite": "arstechnica.com",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/astroid-international-meteor-organization.jpg",
-      "published": "2026-09-16T21:08:14.000Z",
-      "capturedAt": "2026-09-16T23:36:39.259Z",
-      "tags": [],
       "rewritten": false
     }
   ]
