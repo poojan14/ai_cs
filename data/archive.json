@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-18T17:27:46.574Z",
+  "updatedAt": "2026-12-18T21:39:45.395Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0nkgg9d",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "brief": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. 0) - A command injection vulnerability in the Audio, Web and",
+      "whyItMatters": "",
+      "words": 46,
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg",
+      "published": "2026-12-18T17:44:35.000Z",
+      "capturedAt": "2026-12-18T21:39:45.395Z",
+      "tags": [
+        "Hack",
+        "Vulnerability",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0ukc3ju",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "brief": "A raft of reports document that more than 100 sites have been infected in recent weeks. Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways.",
+      "whyItMatters": "",
+      "words": 135,
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica",
+      "sourceSite": "arstechnica.com",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+      "published": "2026-12-18T17:23:52.000Z",
+      "capturedAt": "2026-12-18T21:39:44.142Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "09wrwwr",
       "channel": "sec",
@@ -12807,48 +12847,6 @@
         "Model",
         "Chatbot",
         "Openai"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0s21ytp",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Attackers Exploit Issabel Framework Flaw Enabling Unauthenticated OS Command Execution",
-      "brief": "A critical security flaw in Issabel Framework, a web-based framework for the open-source unified communications PBX software, has come under active exploitation. 3), which can allow an unauthenticated remote attacker to execute arbitrary operating system (OS) commands by taking advantage of a hard-coded",
-      "whyItMatters": "",
-      "words": 43,
-      "url": "https://thehackernews.com/2026/09/attackers-exploit-issabel-framework.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5aXi8Vt3MH8e38-ViNXz-m4hRPrbqDMGcpbMtOc3b-cDLIyEZEjqGvSscW6mR34ZrmPM4lSnv6C9XFTHlgq3UyGLA24gySGqcCzdKr-hIY2QZO8VSXnC-KAsdEz6vTkgdRnVxAZVM7NyrhgpL2xDWR8lcvPInEwgvj0pTgHkC7KStUFglwcLext7eb3w5/s1600/issa.jpg",
-      "published": "2026-09-16T15:50:59.000Z",
-      "capturedAt": "2026-09-17T03:49:48.753Z",
-      "tags": [
-        "Vulnerability",
-        "Exploit",
-        "Attack"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0vu24ia",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Your startup’s next teammate might be an AI agent: Gusto, Insight Partners, and Leland explain what that changes at TechCrunch Disrupt 2026",
-      "brief": "The first few hires at a startup can define the company. But increasingly, not every new capability requires a new employee. AI agents are beginning to take on engineering, customer support, research, and operational work that would previously have been assigned to early team members. For founders, that creates a new question before they even open a job requisition: What should people own, and what should be delegated to AI? ” This session will explore how early-stage companies are building teams where humans and AI agents work alongside each other — and how founders can do that without sacrificing speed, accountability, or culture.",
-      "whyItMatters": "",
-      "words": 103,
-      "url": "https://techcrunch.com/2026/09/16/your-startups-next-teammate-might-be-an-ai-agent-gusto-insight-partners-and-leland-explain-what-that-changes-at-techcrunch-disrupt-2026/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Disrupt-2025-Builders-Stage-Crowd.png?resize=1200,800",
-      "published": "2026-09-17T03:30:00.000Z",
-      "capturedAt": "2026-09-17T03:49:40.278Z",
-      "tags": [
-        "Agent"
       ],
       "rewritten": false
     }
