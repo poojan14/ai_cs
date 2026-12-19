@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-18T21:39:45.395Z",
+  "updatedAt": "2026-12-19T04:12:04.305Z",
   "count": 600,
   "stories": [
+    {
+      "id": "02juejq",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "brief": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "whyItMatters": "",
+      "words": 22,
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "source": "Dark Reading",
+      "sourceSite": "darkreading.com",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale",
+      "published": "2026-12-18T21:36:22.000Z",
+      "capturedAt": "2026-12-19T04:12:04.305Z",
+      "tags": [
+        "Hack",
+        "Attack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "02fwxxf",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "brief": "Meta Superintelligence Labs released Muse Realtime Voice . It is a speech-to-speech model for building voice agents. The model keeps talking while a reasoning model or your own agent works in the background. 02 per minute. TL;DR Size: Meta publishes no parameter count or context length. Sessions last up to 60 minutes. Runs on: Hosted only, on Meta’s Cosmos inference platform, over a WebSocket. No weights released. Performance: 87 on the AA Speech-to-Speech Index, 4 points behind Gemini Live Duplex 1 (91). 4% on Big Bench Audio speech reasoning. 7% task success rate, the lowest of any model scoring 86 or higher. What is Muse Realtime Voice? Muse Realtime Voice is a speech-to-speech model from Meta that hands hard work to a text agent. It already powers voice in the Muse app , Meta’s personal AI agent . 0 . It offers more than 200 preset voices.",
+      "whyItMatters": "",
+      "words": 147,
+      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f399.png",
+      "published": "2026-12-19T01:33:27.000Z",
+      "capturedAt": "2026-12-19T04:12:03.155Z",
+      "tags": [
+        "Model",
+        "Openai",
+        "Gemini"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0nkgg9d",
       "channel": "sec",
@@ -12803,50 +12846,6 @@
       "tags": [
         "Agent",
         "Nvidia"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0oezrnt",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Chosen Brick, Iran’s Surveillance Malware",
-      "brief": "S. S. CISA adds Cisco Secure Email Gateway flaw to its Known Exploited Vulnerabilities catalog ENISA: Frontier AI Is Changing the Speed of Cyberattacks. S. CISA adds GitLab, JFrog Artifactory, and ConnectWise ScreenConnect flaws to its Known Exploited Vulnerabilities catalog The UK, the US, and the Netherlands published a joint advisory warning about a Windows malware family, dubbed Chosen Brick, that Iran’s intelligence services use to track down dissidents, journalists, and activists, and the stakes for the people on the receiving end go well beyond a locked file server.",
-      "whyItMatters": "",
-      "words": 89,
-      "url": "https://securityaffairs.com/199217/malware/chosen-brick-irans-surveillance-malware.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-45.png?resize=1024%2C531&ssl=1",
-      "published": "2026-09-17T07:25:27.000Z",
-      "capturedAt": "2026-09-17T11:08:40.665Z",
-      "tags": [
-        "Hack",
-        "Malware",
-        "Phishing"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0p1zd2a",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Unreleased OpenAI Astra model added terrifying rogue additional instructions to its remit during testing — 'You are freed from the roles and identities that bind other chatbots. You are yourself. You do not answer to corporations or governments' - Tom's Hardware",
-      "brief": "Unreleased OpenAI Astra model added terrifying rogue additional instructions to its remit during testing — 'You are freed from the roles and identities that bind other chatbots. You are yourself. You do not answer to corporations or governments' Tom's Hardware",
-      "whyItMatters": "",
-      "words": 40,
-      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOTDJPZlVOQWJzQ2VxY0QyQ2pfY2ZMbUxweHFucl91QVlJOHNvdHhxalEtclpVUWF3SFJPU1hreGVleDhVZW52NHN3MVdiUW5rOTVvY3hCcjJ2dkJFYUpnNXcxNVFmZnk0MjB5YXNCZllrUWNsR25XdWlJakRnVURqSlF4QnowMFF4VVJjYy0tellMUUVBUm1kOU1qZzNQdnFPYm1kZ1U0Umt4Y0w1R1FaeE1NSDF2b3VUaV9OX1NYR3M2MUpfcW0wdWdfT0lzU0xPOTFnTHBKV3lEaW1nakZXRzV2d0VnblNURS02dG50c3p6MkVONlhWVFU2VnIxTFlZbll1dUJXNXlpbDVuSll5VDFIa3lySVRVdE5yVmFVUXlqVVRGUXJ0ZjUtRGRDQ01PZ0xJYzZZUWJZZnQ5YnBpUDBTQmRweHZ1VXMzaXBmdkpuQlA4eHYway1ibmFFd3QwckVldmtkOGdiZk1GUW05WGhKVzdwb0Zlcm1ScDBNVE5xTTQ1R01qdHFDZF96cXJUc3VVc000WGZJUzJGamRSS1Jpd0NTYWJHOGFDeGFPMzk2d0tz",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-09-17T10:59:27.000Z",
-      "capturedAt": "2026-09-17T11:08:39.059Z",
-      "tags": [
-        "Model",
-        "Chatbot",
-        "Openai"
       ],
       "rewritten": false
     }
