@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-19T11:36:09.236Z",
+  "updatedAt": "2026-12-19T16:37:48.502Z",
   "count": 600,
   "stories": [
+    {
+      "id": "05u7gev",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "ARTEX, CyberStrikeAI and More: Tracking the Rise of Offensive AI Frameworks",
+      "brief": "S. S. S. S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog ARTEX , CyberStrikeAI , PentAGI, HexStrike AI and other AI-powered tools are changing how attackers operate. In 2026, AI has moved beyond writing phishing emails and can now help carry out entire cyberattacks. These tools are known as agentic offensive frameworks (AOFs). io published a field guide showing how defenders can find these tools on the internet and identify the systems running them. Most of these frameworks leave visible traces. Although the AI models are new, the underlying infrastructure is familiar. They use network ports, web dashboards, self-signed TLS certificates and publicly accessible server folders that expose their contents.",
+      "whyItMatters": "",
+      "words": 118,
+      "url": "https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-30.png?resize=733%2C1024&ssl=1",
+      "published": "2026-12-19T11:00:15.000Z",
+      "capturedAt": "2026-12-19T16:37:48.502Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Malware"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "17yesup",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "The year AI got better, and the backlash got worse",
+      "brief": "in 2026, the models got more capable, the companies got richer, and the public got angrier. Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable.",
+      "whyItMatters": "",
+      "words": 134,
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "2026-12-19T15:00:00.000Z",
+      "capturedAt": "2026-12-19T16:37:46.606Z",
+      "tags": [
+        "Model",
+        "Chatbot",
+        "Agent"
+      ],
+      "rewritten": false
+    },
     {
       "id": "05jakhb",
       "channel": "sec",
@@ -12801,48 +12845,6 @@
       "capturedAt": "2026-09-18T03:36:41.525Z",
       "tags": [
         "Deepmind"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0mw7ms5",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "[Virtual Event] Cybersecurity Outlook 2027",
-      "brief": "[Virtual Event] Cybersecurity Outlook 2027",
-      "whyItMatters": "",
-      "words": 5,
-      "url": "https://www.darkreading.com/events/virtual-event-cybersecurity-outlook-2027",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda974ba76f654ef0/6aac1f1d223abe7f12c99357/drve-dec2026.jpg?width=720&quality=80&disable=upscale",
-      "published": "2026-12-03T16:00:00.000Z",
-      "capturedAt": "2026-09-17T21:01:10.198Z",
-      "tags": [
-        "Cyber",
-        "Security"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1n32uez",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Claude Code relaunches Projects to manage multiple AI agents in the cloud",
-      "brief": "Projects allow users to control a team of Claude Code agents that all coordinate with each other. Projects allow users to control a team of Claude Code agents that all coordinate with each other. The revamped projects feature in Claude Code allows users to run multiple agents under the same roof, with a shared memory, goals, and library of files and artifacts. Similar to Grok Bot and other tools that manage groups of AI agents, each project has “threads” running different tasks in parallel, with a “coordinator” directing everything:",
-      "whyItMatters": "",
-      "words": 89,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/997134/anthropic-claude-code-projects",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/videoframe_18541.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-      "published": "2026-09-17T18:58:05.000Z",
-      "capturedAt": "2026-09-17T21:01:08.908Z",
-      "tags": [
-        "Claude",
-        "Agent"
       ],
       "rewritten": false
     }
