@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-19T04:12:04.305Z",
+  "updatedAt": "2026-12-19T11:36:09.236Z",
   "count": 600,
   "stories": [
+    {
+      "id": "05jakhb",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "brief": "S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "whyItMatters": "",
+      "words": 52,
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg",
+      "published": "2026-12-19T06:49:06.000Z",
+      "capturedAt": "2026-12-19T11:36:09.236Z",
+      "tags": [
+        "Hack",
+        "Exploit",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "11q212k",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "brief": "Nine PBS couldn’t access the data after its cloud service provider ghosted it. A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn’t contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating.",
+      "whyItMatters": "",
+      "words": 131,
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica",
+      "sourceSite": "arstechnica.com",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+      "published": "2026-12-18T22:55:08.000Z",
+      "capturedAt": "2026-12-19T11:36:07.853Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "02juejq",
       "channel": "sec",
@@ -12803,49 +12843,6 @@
       "tags": [
         "Claude",
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "17v31xj",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "CISO's Expert Guide to Agentic Pentesting for Websites",
-      "brief": "Attackers now weaponize new vulnerabilities in about five days (Mandiant, part of Google Cloud). The median organization takes 43 days to patch one (Verizon DBIR 2026). A new free guide explains how autonomous AI agents are closing that gap, and what security leaders must demand before pointing one at production. TL;DR Exploitation is now the front door. It starts 31% of breaches (Verizon DBIR",
-      "whyItMatters": "",
-      "words": 64,
-      "url": "https://thehackernews.com/2026/09/cisos-expert-guide-to-agentic.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqOqtV_80Gn3utPVzonjyU94CgrwrcRNCUvdMEMZbOJGmKGOGD_ly8yH-V5AVwUtyNADgEPXySLFga7FZiWBSHCESverdknL-LS6MJSrkv6ejTaFkDM087mWkfBfur7UQ_vXsM8gcBByxyYyn0g3rAENhqJamGszCkPf2LM31d3wDgEUpCuFrGt4mZnUE/s1600/REFF.jpg",
-      "published": "2026-09-17T10:50:53.000Z",
-      "capturedAt": "2026-09-17T16:25:30.606Z",
-      "tags": [
-        "Breach",
-        "Exploit",
-        "Patch"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0fswm0x",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Cute Critters Come to the Cloud: ‘Aniimo’ Launches on GeForce NOW",
-      "brief": "A new creature-catching adventure is ready to stream from the cloud this week. Pawprint Studio’s Aniimo arrives on GeForce NOW at launch, inviting gamers to explore the vibrant continent of Idyll across supported devices. Also this week, 007 First Light receives a path-tracing update on GeForce NOW, alongside a smashing limited-time Deluxe Edition sale on Steam and Epic Games Store . Gaijin Network’s fractured-multiverse action game Active Matter and Annapurna Interactive’s acclaimed space mystery Outer Wilds are also among 11 new titles joining the cloud this week. The path to Idyll begins now. Aniimo is a free-to-play, open-world creature-catching role-playing game where every creature encountered can become a companion. Catch Aniimo with Aniipods, then Twine with them to take on their form and use unique skills to solve puzzles, win battles and overcome challenges.",
-      "whyItMatters": "",
-      "words": 134,
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-aniimo/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/gfn-thursday-9-17-blog-1920x1080-logo.jpg",
-      "published": "2026-09-17T13:00:55.000Z",
-      "capturedAt": "2026-09-17T16:25:28.461Z",
-      "tags": [
-        "Agent",
-        "Nvidia"
       ],
       "rewritten": false
     }
