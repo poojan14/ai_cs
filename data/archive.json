@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-20T16:56:40.398Z",
+  "updatedAt": "2026-12-20T21:10:40.951Z",
   "count": 600,
   "stories": [
+    {
+      "id": "05cw7sc",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Security Affairs newsletter Round 609 by Pierluigi Paganini – INTERNATIONAL EDITION",
+      "brief": "S. S. S. S. S. 3 Astra guesses iPhone PINs from videos of thumb movements",
+      "whyItMatters": "",
+      "words": 15,
+      "url": "https://securityaffairs.com/206013/security/security-affairs-newsletter-round-609-by-pierluigi-paganini-international-edition.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2026/09/securityaffairs-newsletter.jpg",
+      "published": "2026-12-20T13:06:44.000Z",
+      "capturedAt": "2026-12-20T21:10:40.951Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Ransomware"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0f7otv9",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "US Senate passes new chip export controls",
+      "brief": "S. Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass . Among other things, the bill is supposed to block the most powerful AI chips from being exported to US adversaries like China and Iran, block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips. ”",
+      "whyItMatters": "",
+      "words": 92,
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch — AI",
+      "sourceSite": "techcrunch.com",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "published": "2026-12-20T21:05:06.000Z",
+      "capturedAt": "2026-12-20T21:10:39.276Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "1c5xmrn",
       "channel": "sec",
@@ -12800,48 +12840,6 @@
       "capturedAt": "2026-09-19T10:26:57.695Z",
       "tags": [
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0yhxbww",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Public Exploits Released for Four Linux Kernel Flaws That Enable Local Root",
-      "brief": "A security researcher has released working exploit code for four Linux kernel flaws that each let a local user gain root, the highest level of access on a machine. Kernel maintainers have fixed all four over the past few weeks, so a system running an up-to-date kernel is not affected. But the exploit code is now public, and any machine still running an older kernel should be updated. The flaws",
-      "whyItMatters": "",
-      "words": 70,
-      "url": "https://thehackernews.com/2026/09/public-exploits-released-for-four-linux.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixfmcEQbMRp9dJbUmuhA3LSquz7yG3lph_Nbh6NqiVGOPOiOoKYcWbspSqEDBpeyUMH-KK_DHWoBSFmaZPE_BlWRjy4swhpEPCBJ-p2NCJRTceTeDx84tDToap0VrFW304zxv0nKsRSVOMM3GPhFyJ7GZkGPG92N3aKvW3edGBBdoAJl0_fH6IehDA0I8/s1600/linux-kernel.jpg",
-      "published": "2026-09-18T18:02:24.000Z",
-      "capturedAt": "2026-09-19T03:33:37.861Z",
-      "tags": [
-        "Exploit",
-        "Security"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1vl2rir",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Dario Amodei and other AI leaders want to ‘Pace the Frontier’ but…how?",
-      "brief": "A week after an Anthropic researcher’s doomsday warning rattled the AI world, the company’s CEO Dario Amodei has outlined his plan to “pace the frontier” of AI development. The proposal leans on independent safety evaluators and coordination between AI labs in democratic countries, and it’s already picked up some industry support, along with some pointed pushback from Nvidia’s Jensen Huang. Watch",
-      "whyItMatters": "",
-      "words": 61,
-      "url": "https://techcrunch.com/video/dario-amodei-and-other-ai-leaders-want-to-pace-the-frontier-buthow/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294935494.jpg?resize=1200,800",
-      "published": "2026-09-18T17:09:56.000Z",
-      "capturedAt": "2026-09-19T03:33:36.143Z",
-      "tags": [
-        "Anthropic",
-        "Nvidia"
       ],
       "rewritten": false
     }
