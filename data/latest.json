@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-20T11:44:06.924Z",
-  "nextUpdateAt": "2026-12-20T14:44:06.924Z",
+  "generatedAt": "2026-12-20T16:56:40.398Z",
+  "nextUpdateAt": "2026-12-20T19:56:40.398Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "0tk5idf",
+      "id": "1qlnqna",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots - Bitcoin Foundation",
-      "brief": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots Bitcoin Foundation",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "brief": "5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. 0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. 0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. 0 core) is the strongest TypeScript-first framework, with workflows, memory and a local Studio. 1 (Dec 16) 30,910 Basic Yes Not covered here How we picked We did not run a head-to-head benchmark, because no standard one exists for frameworks. Agent quality depends mostly on the model, the tools and the prompts. A framework mainly changes reliability, control and developer speed. So we scored each option on 6 checks: Stability: a stable major version and a steady release cadence. State and durability: can a run pause, survive a crash and resume? Human-in-the-loop: can a person approve or edit a step mid-run? Interoperability: support for MCP tools and the A2A protocol.",
       "whyItMatters": "",
-      "words": 9,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEp6YmhKaUd3NVlFRmV6RE9WeE5hRlhUTDdFemlHUmI5bHdiR2RIUGZFMHJ2QlhPNkxoa29odW40THROYS1KdkpDdVVvSk5OWUc1cXc5cGswS0xPOU1temNBR3UwUEw0STFLZVM0bWMyMjdnWTFHZVQwNjVfaDNkb09HNjg1ZC1ULXB0WjhHR2xQcDM1cmlJb2hlVERreHg0MUdtLUVTX3ZFZXRGNmdJVVlLSQ",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-12-20T11:21:54.000Z",
-      "capturedAt": "2026-12-20T11:44:05.513Z",
+      "words": 150,
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "",
+      "published": "2026-12-20T15:20:41.000Z",
+      "capturedAt": "2026-12-20T16:56:38.837Z",
       "tags": [
-        "Artificial Intelligence"
+        "Model",
+        "Openai",
+        "Anthropic"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "0fhkmp6",
+      "id": "1c5xmrn",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "brief": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. SecurityWeek's CISO Forum is holding a series of two virtual roundtables bringing together senior cybersecurity leaders to examine the emerging threats, strategic priorities, and operational challenges shaping the year ahead. Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. (Steve Durbin)",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "brief": "President Donald Trump's pick to be the country’s next cyber director suffered a major setback on Sunday after senators didn’t take up the nomination before adjourning for the year. Lawmakers voted through the night and into early Sunday morning to finish their work for the 119th Congress, passing several bills and confirming a group of controversial nominees that were among Trump’s top priorities for the lame-duck session. But Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up — and it’s unclear whether she will be before Democrats retake the majority in January. Senate Republicans initially included Davies, the Pentagon’s chief information officer, among a roster of nominees on a so-called “hotline,” a parliamentary procedure to test for potential objections. Her inclusion may have prompted other senators to seek unrelated concessions in exchange for their vote to confirm her.",
       "whyItMatters": "",
-      "words": 76,
-      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-      "source": "SecurityWeek",
-      "sourceSite": "securityweek.com",
-      "image": "",
-      "published": "2026-12-20T11:00:00.000Z",
-      "capturedAt": "2026-12-20T11:44:06.924Z",
+      "words": 143,
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "source": "The Record",
+      "sourceSite": "therecord.media",
+      "image": "http://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg",
+      "published": "2026-12-20T16:22:00.000Z",
+      "capturedAt": "2026-12-20T16:56:40.398Z",
       "tags": [
-        "Exploit",
-        "Patch",
-        "Security"
+        "Cyber"
       ],
       "rewritten": false
     }
