@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-20T03:56:12.091Z",
+  "updatedAt": "2026-12-20T11:44:06.924Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0fhkmp6",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "brief": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. SecurityWeek's CISO Forum is holding a series of two virtual roundtables bringing together senior cybersecurity leaders to examine the emerging threats, strategic priorities, and operational challenges shaping the year ahead. Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. (Steve Durbin)",
+      "whyItMatters": "",
+      "words": 76,
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "sourceSite": "securityweek.com",
+      "image": "",
+      "published": "2026-12-20T11:00:00.000Z",
+      "capturedAt": "2026-12-20T11:44:06.924Z",
+      "tags": [
+        "Exploit",
+        "Patch",
+        "Security"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0tk5idf",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots - Bitcoin Foundation",
+      "brief": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots Bitcoin Foundation",
+      "whyItMatters": "",
+      "words": 9,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEp6YmhKaUd3NVlFRmV6RE9WeE5hRlhUTDdFemlHUmI5bHdiR2RIUGZFMHJ2QlhPNkxoa29odW40THROYS1KdkpDdVVvSk5OWUc1cXc5cGswS0xPOU1temNBR3UwUEw0STFLZVM0bWMyMjdnWTFHZVQwNjVfaDNkb09HNjg1ZC1ULXB0WjhHR2xQcDM1cmlJb2hlVERreHg0MUdtLUVTX3ZFZXRGNmdJVVlLSQ",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-20T11:21:54.000Z",
+      "capturedAt": "2026-12-20T11:44:05.513Z",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1ag18c4",
       "channel": "sec",
@@ -12801,47 +12843,6 @@
       "tags": [
         "Model",
         "Openai"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0c9mx84",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Cisco Zero-Day Highlights API Endpoint Authentication Issues",
-      "brief": "The authentication bypass flaw CVE-2026-76460 impacts Cisco's Identity Services Engine (ISE) and received a maximum 10 out of 10 CVSS score.",
-      "whyItMatters": "",
-      "words": 21,
-      "url": "https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9b9202e55102d483/6aad857c8cb60c3268956114/api-saifulasmee_chede-Getty-2203607940.jpg?width=720&quality=80&disable=upscale",
-      "published": "2026-09-18T19:26:47.000Z",
-      "capturedAt": "2026-09-18T20:31:52.337Z",
-      "tags": [
-        "Zero-Day"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1h90lex",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "A new chapter for MIT Reads",
-      "brief": "As it marks its 10-year anniversary, MIT Reads is being reimagined for the age of artificial intelligence. Recognizing the need to foster social connection and a sense of our shared humanity, the popular MIT Libraries’ program will turn its focus to fiction and memoir, and to the particular power of stories to help us understand ourselves and our place in the world. “At MIT, we spend a great deal of time on imagining and building for the future. Reading fiction prompts us to think about how what we build might change us,” says MIT Libraries Director Chris Bourg. ” MIT Reads is also evolving with MIT as it explores AI’s influence on the education landscape and the social fabric of the Institute. The value of collective reading, reflection, and discussion has never been more relevant.",
-      "whyItMatters": "",
-      "words": 135,
-      "url": "https://news.mit.edu/2026/new-chapter-mit-reads-0918",
-      "source": "MIT News — AI",
-      "sourceSite": "news.mit.edu",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202609/mit-reads-10-years-00_0.png?itok=0ZOA1D2u",
-      "published": "2026-09-18T16:30:00.000Z",
-      "capturedAt": "2026-09-18T20:31:50.795Z",
-      "tags": [
-        "Artificial Intelligence",
-        "Robot"
       ],
       "rewritten": false
     }

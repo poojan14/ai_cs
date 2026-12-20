@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-20T03:56:12.091Z",
-  "nextUpdateAt": "2026-12-20T06:56:12.091Z",
+  "generatedAt": "2026-12-20T11:44:06.924Z",
+  "nextUpdateAt": "2026-12-20T14:44:06.924Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "1pkk11f",
+      "id": "0tk5idf",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
-      "brief": "5 , a streaming speech-to-text model built for voice agents. 5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1. 10 per audio hour on every plan. 5M parameters. Runs on: Inworld’s cloud API via WebSocket streaming or REST. No self-hosting. SAVA alone runs on 1 CPU thread (under 3 ms per 40 ms frame on an Apple M3 Max). Performance: Lower error rates than STT-1 on 8 English conditions and 28 languages. About 58 ms to final transcript on Coval. 85% (minus 34%). 72% WER. French improved only 2%. 5? It is the successor to Inworld’s Realtime STT-1, launched on 17 Dec 2026 . The model targets live voice agents: phone bots, tutors and companion apps. It ships in the API and the STT playground .",
+      "title": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots - Bitcoin Foundation",
+      "brief": "Apple Watch Artificial Intelligence Apps: ChatGPT Dots Bitcoin Foundation",
       "whyItMatters": "",
-      "words": 143,
-      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
-      "source": "MarkTechPost",
-      "sourceSite": "marktechpost.com",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
-      "published": "2026-12-19T18:34:00.000Z",
-      "capturedAt": "2026-12-20T03:56:10.708Z",
+      "words": 9,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEp6YmhKaUd3NVlFRmV6RE9WeE5hRlhUTDdFemlHUmI5bHdiR2RIUGZFMHJ2QlhPNkxoa29odW40THROYS1KdkpDdVVvSk5OWUc1cXc5cGswS0xPOU1temNBR3UwUEw0STFLZVM0bWMyMjdnWTFHZVQwNjVfaDNkb09HNjg1ZC1ULXB0WjhHR2xQcDM1cmlJb2hlVERreHg0MUdtLUVTX3ZFZXRGNmdJVVlLSQ",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-20T11:21:54.000Z",
+      "capturedAt": "2026-12-20T11:44:05.513Z",
       "tags": [
-        "Model",
-        "Agent"
+        "Artificial Intelligence"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "1ag18c4",
+      "id": "0fhkmp6",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "brief": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. 24 million customer registration records and up to 6 million shipping transaction records. The hacker may have also obtained already sold digital game codes used for some Konami games and downloadable content. Konami is a major Japanese video game developer, publisher, and entertainment conglomerate, with an annual revenue of over $3 billion. They are known for video game titles such as Metal Gear Solid, eFootball (Pro Evolution Soccer), Silent Hill, Castlevania, and Bomberman, as well as the Yu-Gi-Oh! trading card game. Konami Style is the game company's official storefront in Japan, shipping to domestic addresses. The exposed shipping information records, totaling 6 million, include only names, telephone numbers, and addresses.",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "brief": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. SecurityWeek's CISO Forum is holding a series of two virtual roundtables bringing together senior cybersecurity leaders to examine the emerging threats, strategic priorities, and operational challenges shaping the year ahead. Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. (Steve Durbin)",
       "whyItMatters": "",
-      "words": 132,
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "source": "BleepingComputer",
-      "sourceSite": "bleepingcomputer.com",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
-      "published": "2026-12-19T15:17:34.000Z",
-      "capturedAt": "2026-12-20T03:56:12.091Z",
+      "words": 76,
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "sourceSite": "securityweek.com",
+      "image": "",
+      "published": "2026-12-20T11:00:00.000Z",
+      "capturedAt": "2026-12-20T11:44:06.924Z",
       "tags": [
-        "Breach",
-        "Hack"
+        "Exploit",
+        "Patch",
+        "Security"
       ],
       "rewritten": false
     }
