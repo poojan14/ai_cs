@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-19T23:47:17.734Z",
-  "nextUpdateAt": "2026-12-20T02:47:17.734Z",
+  "generatedAt": "2026-12-20T03:56:12.091Z",
+  "nextUpdateAt": "2026-12-20T06:56:12.091Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "0j2leed",
+      "id": "1pkk11f",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "brief": "” His expectations seem to have been met — at least judging from the response on social media, where numerous posts accused the company of anti-competitive behavior. ”",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "brief": "5 , a streaming speech-to-text model built for voice agents. 5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1. 10 per audio hour on every plan. 5M parameters. Runs on: Inworld’s cloud API via WebSocket streaming or REST. No self-hosting. SAVA alone runs on 1 CPU thread (under 3 ms per 40 ms frame on an Apple M3 Max). Performance: Lower error rates than STT-1 on 8 English conditions and 28 languages. About 58 ms to final transcript on Coval. 85% (minus 34%). 72% WER. French improved only 2%. 5? It is the successor to Inworld’s Realtime STT-1, launched on 17 Dec 2026 . The model targets live voice agents: phone bots, tutors and companion apps. It ships in the API and the STT playground .",
       "whyItMatters": "",
-      "words": 28,
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-      "published": "2026-12-19T20:05:57.000Z",
-      "capturedAt": "2026-12-19T23:47:16.521Z",
+      "words": 143,
+      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+      "published": "2026-12-19T18:34:00.000Z",
+      "capturedAt": "2026-12-20T03:56:10.708Z",
       "tags": [
-        "Anthropic"
+        "Model",
+        "Agent"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "0sru89j",
+      "id": "1ag18c4",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure",
-      "brief": "S. S. S. S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog Revenskii pleaded guilty to conspiracy to commit wire fraud, conspiracy to damage protected computer systems, and aggravated identity theft. He has been in US federal custody since November 2025. According to court documents, Revenskii worked with the Russia-linked group Sector16 between February and October 2025. The group targeted energy infrastructure in the United States, Ukraine, Latvia, France, Germany and other countries considered hostile by the Russian government. Its operations focused on industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems, which monitor and control physical industrial processes.",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "brief": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. 24 million customer registration records and up to 6 million shipping transaction records. The hacker may have also obtained already sold digital game codes used for some Konami games and downloadable content. Konami is a major Japanese video game developer, publisher, and entertainment conglomerate, with an annual revenue of over $3 billion. They are known for video game titles such as Metal Gear Solid, eFootball (Pro Evolution Soccer), Silent Hill, Castlevania, and Bomberman, as well as the Yu-Gi-Oh! trading card game. Konami Style is the game company's official storefront in Japan, shipping to domestic addresses. The exposed shipping information records, totaling 6 million, include only names, telephone numbers, and addresses.",
       "whyItMatters": "",
-      "words": 109,
-      "url": "https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://securityaffairs.com/wp-content/uploads/2015/03/DoJ.jpg",
-      "published": "2026-12-19T16:39:18.000Z",
-      "capturedAt": "2026-12-19T23:47:17.734Z",
+      "words": 132,
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "sourceSite": "bleepingcomputer.com",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+      "published": "2026-12-19T15:17:34.000Z",
+      "capturedAt": "2026-12-20T03:56:12.091Z",
       "tags": [
-        "Hack",
-        "Malware",
-        "Cyber"
+        "Breach",
+        "Hack"
       ],
       "rewritten": false
     }

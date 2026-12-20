@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-19T23:47:17.734Z",
+  "updatedAt": "2026-12-20T03:56:12.091Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1ag18c4",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "brief": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. 24 million customer registration records and up to 6 million shipping transaction records. The hacker may have also obtained already sold digital game codes used for some Konami games and downloadable content. Konami is a major Japanese video game developer, publisher, and entertainment conglomerate, with an annual revenue of over $3 billion. They are known for video game titles such as Metal Gear Solid, eFootball (Pro Evolution Soccer), Silent Hill, Castlevania, and Bomberman, as well as the Yu-Gi-Oh! trading card game. Konami Style is the game company's official storefront in Japan, shipping to domestic addresses. The exposed shipping information records, totaling 6 million, include only names, telephone numbers, and addresses.",
+      "whyItMatters": "",
+      "words": 132,
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "sourceSite": "bleepingcomputer.com",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg",
+      "published": "2026-12-19T15:17:34.000Z",
+      "capturedAt": "2026-12-20T03:56:12.091Z",
+      "tags": [
+        "Breach",
+        "Hack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1pkk11f",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "brief": "5 , a streaming speech-to-text model built for voice agents. 5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1. 10 per audio hour on every plan. 5M parameters. Runs on: Inworld’s cloud API via WebSocket streaming or REST. No self-hosting. SAVA alone runs on 1 CPU thread (under 3 ms per 40 ms frame on an Apple M3 Max). Performance: Lower error rates than STT-1 on 8 English conditions and 28 languages. About 58 ms to final transcript on Coval. 85% (minus 34%). 72% WER. French improved only 2%. 5? It is the successor to Inworld’s Realtime STT-1, launched on 17 Dec 2026 . The model targets live voice agents: phone bots, tutors and companion apps. It ships in the API and the STT playground .",
+      "whyItMatters": "",
+      "words": 143,
+      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
+      "published": "2026-12-19T18:34:00.000Z",
+      "capturedAt": "2026-12-20T03:56:10.708Z",
+      "tags": [
+        "Model",
+        "Agent"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0sru89j",
       "channel": "sec",
@@ -12800,50 +12842,6 @@
       "tags": [
         "Artificial Intelligence",
         "Robot"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1kdkqx4",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Microsoft Patches CVSS 10.0 Azure AI Foundry Flaw Enabling Unauthorized Privilege Escalation",
-      "brief": "Microsoft has released fixes for a maximum-severity security flaw in Azure AI Foundry that could be exploited to achieve privilege escalation. No customer action is required. 0. \"Missing authentication for critical function in Azure AI Foundry allows an unauthorized attacker to elevate privileges over a network,\"",
-      "whyItMatters": "",
-      "words": 46,
-      "url": "https://thehackernews.com/2026/09/microsoft-patches-cvss-100-azure-ai.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiML2C2l_2QmIUPPt9Gs6K9nVdVk9WZWhJaeBQjf92a7R0O0ghnhNznkqPHwG1quCmfadrkibl0WJhLioNmbATDXGxPcy6EHuDVvUrcDF_q0m23IQD1CxL0DsMZT2ZnXCtOyGADMztIcBmgQzaAvNQR39JWnvbG085s4q4W01UQnH4g-Yj15_ZKrJXDaOpQ/s1600/ms-azure.jpg",
-      "published": "2026-09-18T12:47:04.000Z",
-      "capturedAt": "2026-09-18T15:58:06.997Z",
-      "tags": [
-        "Vulnerability",
-        "Exploit",
-        "Patch"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "15a0oxm",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Could AI really kill us all? Your questions, answered.",
-      "brief": "You had a lot of questions about the recent claims that humanity is facing an existential risk from AI. We had a go at answering a few. But attendees had so many more questions than we had time to answer in the 30 minute session. So we asked our senior AI editor Will Douglas Heaven and AI reporter Grace Huckins to round up some of the best questions attendees submitted and try their best to answer them. Yes, eventually. Unfortunately, my journalistic powers of prognostication aren’t powerful enough for me to tell you how. But it certainly could be because of AI. AI-powered drones have already killed people in Ukraine, and AI-driven cyberattacks on hospitals will surely claim victims before long.",
-      "whyItMatters": "",
-      "words": 121,
-      "url": "https://www.technologyreview.com/2026/09/18/1144435/could-ai-really-kill-us-all-your-questions-answered/",
-      "source": "MIT Technology Review — AI",
-      "sourceSite": "technologyreview.com",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/260917_RoundTable2.jpg?resize=1200,600",
-      "published": "2026-09-18T11:29:22.000Z",
-      "capturedAt": "2026-09-18T15:58:05.582Z",
-      "tags": [
-        "Model",
-        "Chatbot",
-        "Openai"
       ],
       "rewritten": false
     }
