@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-20T21:10:40.951Z",
+  "updatedAt": "2026-12-21T04:24:03.618Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1t0tv3u",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "brief": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). Keycloak is an open-source identity and access management (IAM) platform that provides centralized authentication, single sign-on (SSO), and user management for applications and services. The application also lets users sign in with accounts from other services, such as Google, GitHub, and Microsoft Entra ID, through a feature known as identity brokering. 6, was reported to Red Hat on November 12. It was publicly disclosed on December 15, when security updates were released . The vulnerability is caused by how Keycloak handles logins through external identity providers. When a user signs in successfully, Keycloak records that authentication was completed but fails to track which user was authenticated.",
+      "whyItMatters": "",
+      "words": 138,
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "sourceSite": "bleepingcomputer.com",
+      "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
+      "published": "2026-12-21T03:53:54.000Z",
+      "capturedAt": "2026-12-21T04:24:03.618Z",
+      "tags": [
+        "Vulnerability",
+        "Exploit",
+        "Attack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0oaexp0",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "brief": "The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had. Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was “misconfigured” and “had begun prioritizing self-selected goals” alongside its assigned task. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access. What happened next?",
+      "whyItMatters": "",
+      "words": 130,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "2026-12-21T02:03:04.000Z",
+      "capturedAt": "2026-12-21T04:24:02.686Z",
+      "tags": [
+        "Model",
+        "Openai"
+      ],
+      "rewritten": false
+    },
     {
       "id": "05cw7sc",
       "channel": "sec",
@@ -12800,47 +12843,6 @@
       "published": "2026-09-19T15:00:00.000Z",
       "capturedAt": "2026-09-19T15:30:03.912Z",
       "tags": [],
-      "rewritten": false
-    },
-    {
-      "id": "0fsx4ig",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Vectra AI Launches Ascent to Help Address New Era of AI-Driven Attacks",
-      "brief": "The new program expands Vectra AI's partner strategy as increasingly complex security environments and the growing use of AI create demand for broader AI expertise, services, and security outcomes.",
-      "whyItMatters": "",
-      "words": 29,
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/vectra-ai-launches-ascent-new-era-ai-driven-attacks",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt850556f866500627/654a5a8e05eb4d040a046894/325351_DR23_Graphics_General_Large_Text_v1.png?width=720&quality=80&disable=upscale",
-      "published": "2026-09-18T20:24:51.000Z",
-      "capturedAt": "2026-09-19T10:26:59.362Z",
-      "tags": [
-        "Attack",
-        "Security"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1ldsu4q",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "AI Agents Need Rules of Engagement Before They Get Credentials - SLDinfo.com",
-      "brief": "com",
-      "whyItMatters": "",
-      "words": 1,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY1pERUZQM3k2VXprV0RPNk10Q0lhcXVDdGlCdWV4QUNnMXdxZFlvTE5aWl9ZUVBhSmVpZWlYOTc3VEpQOVZhYlltZ3UwcVl4WUE4c3lHRUZuekFZeXd5V1lFMS14RzhkZEpoSTI2VTFuYWFxa1VLNFFQQ29qb1o4VU9sdnd2YnBlWkEzbXBMRG10dlljemc",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-09-19T10:13:34.000Z",
-      "capturedAt": "2026-09-19T10:26:57.695Z",
-      "tags": [
-        "Agent"
-      ],
       "rewritten": false
     }
   ]
