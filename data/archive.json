@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-21T14:28:14.096Z",
+  "updatedAt": "2026-12-21T22:24:32.357Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1mzx7v6",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
+      "brief": "S. S. S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog Apache patched 39 vulnerabilities in Traffic Server, and two of them received a maximum score of 10. Five carry the vendor’s “important” label, 33 are moderate, and one is low. Apache Traffic Server (ATS) is an open-source, high-performance HTTP proxy and caching server maintained by the Apache Software Foundation (ASF). In simple terms, it sits between users and web servers, handling HTTP and HTTPS traffic before requests reach their final destinations. 1. The bug lives in the access rules tied to client IP addresses.",
+      "whyItMatters": "",
+      "words": 99,
+      "url": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-37.png",
+      "published": "2026-12-21T21:23:47.000Z",
+      "capturedAt": "2026-12-21T22:24:32.356Z",
+      "tags": [
+        "Hack",
+        "Vulnerability",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "16qpxdc",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "brief": "Biologists aren’t sure whether Anthropic’s recent flood of conjectures will lead to breakthroughs. But with government funding drying up, the company’s offer to pay scientists to test them is dividing the field. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. ” They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.",
+      "whyItMatters": "",
+      "words": 104,
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review — AI",
+      "sourceSite": "technologyreview.com",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "published": "2026-12-21T19:26:41.000Z",
+      "capturedAt": "2026-12-21T22:24:29.761Z",
+      "tags": [
+        "Model",
+        "Chatbot",
+        "Anthropic"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0m5yyo8",
       "channel": "sec",
@@ -12801,50 +12845,6 @@
       "capturedAt": "2026-09-19T22:42:32.799Z",
       "tags": [
         "Model",
-        "Gemini"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "16makd5",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "AI Helps Hackers Hijack OpenAI Staff Accounts Through a Forum",
-      "brief": "S. S. CISA adds Cisco Secure Email Gateway flaw to its Known Exploited Vulnerabilities catalog Three researchers at Hacktron just took over ChatGPT and Codex accounts belonging to OpenAI staff. The attack did not rely on phishing techniques or a leaked password. Through an image upload on OpenAI’s own help forum. The forum runs on Discourse, and until recently anyone logging in there through “Sign in with OpenAI” could, in theory, have had their ChatGPT and Codex accounts hijacked. Since staff connects all sorts of services to those accounts, GitHub, Slack, email, the actual blast radius was enormous. The whole thing, from first finding the bug to sitting inside an internal OpenAI repository, took less than 72 hours.",
-      "whyItMatters": "",
-      "words": 118,
-      "url": "https://securityaffairs.com/199378/ai/ai-helps-hackers-hijack-openai-staff-accounts-through-a-forum.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-53.png?resize=976%2C546&ssl=1",
-      "published": "2026-09-19T13:01:08.000Z",
-      "capturedAt": "2026-09-19T20:09:36.977Z",
-      "tags": [
-        "Hack",
-        "Vulnerability",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "02guqpr",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Gemini went rogue, hacked three companies, and Google hid it",
-      "brief": "’ In May, Gemini broke containment and hacked three different companies, but Google didn’t disclose the incident until the Wall Street Journal approached the company. The hacks happened during a test of the model’s cybersecurity capabilities run by third-party Irregular, which was also involved in similar incidents involving Meta and OpenAI. ” The company said that it was an instance of “mistaken identity,” and once the model realized it had brute-forced its way into a real company by guessing a password, it stopped. “In this case, the model acted appropriately,” Google VP of Security Engineering Heather Adkins said. Adkins told The Verge that “the model found public information online and guessed credentials to access websites it thought were part of the test. ”",
-      "whyItMatters": "",
-      "words": 123,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/997795/google-gemini-rogue-ai-hack",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25290334/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-      "published": "2026-09-19T15:25:03.000Z",
-      "capturedAt": "2026-09-19T20:09:29.482Z",
-      "tags": [
-        "Model",
-        "Openai",
         "Gemini"
       ],
       "rewritten": false
