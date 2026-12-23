@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-23T01:05:30.279Z",
+  "updatedAt": "2026-12-23T09:38:47.752Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1nkod9j",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "brief": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "whyItMatters": "",
+      "words": 60,
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
+      "published": "2026-12-23T08:06:55.000Z",
+      "capturedAt": "2026-12-23T09:38:47.752Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Attack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "13rv2nx",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "From writing simple emails to the creation of an AI-powered avatar, managers are increasingly using artificial intelligence to interact with their teams, at the risk of arousing mistrust and exasperation. | via ANC 24/7 Link to the full story in the comments section. - Facebook",
+      "brief": "From writing simple emails to the creation of an AI-powered avatar, managers are increasingly using artificial intelligence to interact with their teams, at the risk of arousing mistrust and exasperation. | via ANC 24/7 Link to the full story in the comments section. Facebook",
+      "whyItMatters": "",
+      "words": 44,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaTctRXFQZEZlemtaU3FScHhwdTF2LTdzLVhpdmJyVzlrVUJtZ193RnRNSF9qS3NEaERyUGFTc2dZSVBmVDExbzJjdjFZU2ZYWjUtTlRlYU44dHJsNU84M2Z3SktpUm43NldQWEdHOTVGZkxlLWVmNWVGVGd4RjBpNm1XdmpXeHZ2SlpTOUN1cW1vVVF4RFhYd3ktS1RnUmNNclRjYzlhQjl0enJsVnZBODBnaVI1M2d2OXg1blJ3Z0Z5cHpLYnZGNW5WXzFUTkp5QUplLVF3",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-23T09:03:04.000Z",
+      "capturedAt": "2026-12-23T09:38:46.153Z",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "rewritten": false
+    },
     {
       "id": "03khmfw",
       "channel": "sec",
@@ -12816,48 +12858,6 @@
       "capturedAt": "2026-09-20T23:02:24.850Z",
       "tags": [
         "Model"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1gfbhjh",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "U.S. CISA adds Linux Kernel flaws to its Known Exploited Vulnerabilities catalog",
-      "brief": "S. S. S. Cybersecurity and Infrastructure Security Agency (CISA) added [ 1 , 2 ] the following vulnerabilities to its Known Exploited Vulnerabilities (KEV) catalog : At the time of this writing, there are currently no details on how the three vulnerabilities are being exploited in the wild, or whether they are being used together as part of a single attack chain. According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities , FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog. Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.",
-      "whyItMatters": "",
-      "words": 118,
-      "url": "https://securityaffairs.com/199430/security/u-s-cisa-adds-linux-kernel-flaws-to-its-known-exploited-vulnerabilities-catalog-2.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
-      "published": "2026-09-20T16:12:59.000Z",
-      "capturedAt": "2026-09-20T20:26:22.592Z",
-      "tags": [
-        "Hack",
-        "Vulnerability",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "02qweg0",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "No one is surprised that Nvidia’s Jensen Huang thinks AI fears are overblown.",
-      "brief": "The man who may stand to make the most money from the AI boom seems to think he knows better than anyone else, including researchers who have studied and worked on AI for decades. In an interview with CBS Sunday Morning , he claimed there was a “0% chance” of AI being the end of the world . He also said of people sounding the alarm about the dangers of AI that, “Scaring people is unnecessary. ” He even argued that there was no need for new rules, laws, or guidelines, in the face of several high-profile cases in which models escaped containment and hacked other companies.",
-      "whyItMatters": "",
-      "words": 107,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/997936/nvidia-jensen-huang-ai-fears-overblown",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKP210_JENSEN_HUANG_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "2026-09-20T18:50:18.000Z",
-      "capturedAt": "2026-09-20T20:26:20.618Z",
-      "tags": [
-        "Nvidia"
       ],
       "rewritten": false
     }
