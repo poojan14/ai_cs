@@ -1,7 +1,48 @@
 {
-  "updatedAt": "2026-12-23T09:38:47.752Z",
+  "updatedAt": "2026-12-23T18:44:58.495Z",
   "count": 600,
   "stories": [
+    {
+      "id": "09bwpc7",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "brief": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "whyItMatters": "",
+      "words": 11,
+      "url": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "source": "Dark Reading",
+      "sourceSite": "darkreading.com",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4ca3346c846f160/6b2be1bd31b85fa9d10a1bdf/Know_Your_Attack_EL.jpg?width=720&quality=80&disable=upscale",
+      "published": "2027-02-09T16:00:00.000Z",
+      "capturedAt": "2026-12-23T18:44:58.495Z",
+      "tags": [
+        "Cyber",
+        "Attack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0xby2fd",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "brief": "Times of San Diego and MIT Technology Review found hundreds of cases in which people died in view of Border Patrol surveillance towers. Local authorities rarely, if ever, review the footage. After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia. This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says.",
+      "whyItMatters": "",
+      "words": 127,
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review — AI",
+      "sourceSite": "technologyreview.com",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+      "published": "2026-12-23T17:00:00.000Z",
+      "capturedAt": "2026-12-23T18:44:58.077Z",
+      "tags": [
+        "Agent"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1nkod9j",
       "channel": "sec",
@@ -12818,46 +12859,6 @@
       "tags": [
         "Artificial Intelligence",
         "Generative"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1jffbek",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Researchers escape OpenAI Codex sandbox to run commands on host",
-      "brief": "Security researchers found two ways out of the OpenAI Codex sandbox, one of them capable of running commands on a developer's machine from Codex's most locked-down mode, with no approval prompt and nothing shown on screen. Both flaws were reported to OpenAI on August 12 and fixed within eight days, according to Oren Yomtov of Accomplish AI. The more serious of the two, which the researchers call Heapjack, turns a routine action into remote code execution: open someone else's repository in Codex, ask it a question about the code, and whoever wrote that repository gets unsandboxed command execution on your computer. Codex is OpenAI's coding agent, available as a command-line tool and a desktop app. Like rival agents, it runs the model's actions inside a sandbox so that untrusted code cannot touch the wider system. Both escapes work by defeating that boundary from the inside. toml' file at install time.",
-      "whyItMatters": "",
-      "words": 150,
-      "url": "https://www.bleepingcomputer.com/news/security/researchers-escape-openai-codex-sandbox-to-run-commands-on-host/",
-      "source": "BleepingComputer",
-      "sourceSite": "bleepingcomputer.com",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/09/17/OpenAI.jpg",
-      "published": "2026-09-20T12:00:00.000Z",
-      "capturedAt": "2026-09-20T23:02:27.211Z",
-      "tags": [
-        "Patch"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "03xpjxh",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "World model companies are keeping a lot of secrets",
-      "brief": "This week, I moderated a panel on world models at the All In conference (no relation to the podcast), and it gave me a chance to dig into one of the most mysterious corners of the AI world. The big players in the space are Yann LeCun’s AMI Labs and Fei-Fei Li’s World Labs — and while both have accumulated a lot of buzz and funding, they also rank pretty low on the trying-to-make-money scale . At their core, world models are about automating spatial intelligence , so the field could head in lots of exciting and lucrative directions, from robotics to interactive video to more complex self-driving systems.",
-      "whyItMatters": "",
-      "words": 109,
-      "url": "https://techcrunch.com/2026/09/20/world-model-companies-are-keeping-a-lot-of-secrets/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/ALLIN_16-09-AM_melanieolmsteadphotographe-635.jpg?w=1024",
-      "published": "2026-09-20T20:29:07.000Z",
-      "capturedAt": "2026-09-20T23:02:24.850Z",
-      "tags": [
-        "Model"
       ],
       "rewritten": false
     }
