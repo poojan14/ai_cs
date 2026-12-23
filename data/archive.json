@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-22T20:41:58.432Z",
+  "updatedAt": "2026-12-23T01:05:30.279Z",
   "count": 600,
   "stories": [
+    {
+      "id": "03khmfw",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign",
+      "brief": "My New Book is out! S. 7 Million Govee Users to Hackers AI agents are now carrying out much of the work in hacking campaigns against defense suppliers, from selecting targets to exploiting vulnerabilities and deciding what to do next. Four servers left exposed on the internet have revealed how these operations work. io published a detailed report, after sharing findings with CISA and national CERTs to help warn affected organizations. The agents performed many of these tasks without human intervention. Our AttackCapture platform uncovered four exposed attacker workspaces where AI agents ran most of the attack loop: ranking targets, launching exploit workers, judging the results, and queuing the next run. A human still seeded the target lists and set the scope, and at least once overrode a model that refused a target.",
+      "whyItMatters": "",
+      "words": 133,
+      "url": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-39.png?resize=1024%2C695&ssl=1",
+      "published": "2026-12-22T14:28:09.000Z",
+      "capturedAt": "2026-12-23T01:05:30.278Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Vulnerability"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1dd4c46",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "brief": "Some tell The Verge they don’t believe anyone at AI companies understands what their models are producing. Some tell The Verge they don’t believe anyone at AI companies understands what their models are producing. OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field’s cardinal rule — “show your work,” a basic step that any serious practitioner should know — and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping “results” on mathematicians en masse without apparent care for how they land or what the results themselves even mean, leaving researchers struggling to figure everything out themselves.",
+      "whyItMatters": "",
+      "words": 131,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "2026-12-22T19:43:10.000Z",
+      "capturedAt": "2026-12-23T01:05:29.707Z",
+      "tags": [
+        "Openai",
+        "Anthropic"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0n4ijl3",
       "channel": "sec",
@@ -12816,45 +12859,6 @@
       "tags": [
         "Nvidia"
       ],
-      "rewritten": false
-    },
-    {
-      "id": "1ctkc4r",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Malicious npm packages evade install-script defenses at runtime",
-      "brief": "An ongoing npm malware campaign involving the 'indexed-btree' package shows how threat actors bypass supply chain defenses by hiding malicious code in a package's normal runtime behavior rather than in installation scripts. The package, spotted by Checkmarx researchers, attempts to impersonate the legitimate 'sorted-btree' library and has already amassed 2 million weekly downloads. The campaign may also have generated significant profits for the attackers, who, according to Checkmarx, use a wallet holding 109 ETH. However, the report does not say those funds came from cryptocurrency theft. In June 2026, GitHub announced a set of npm security measures designed to help prevent supply chain attacks that have shaken open-source ecosystems repeatedly since late 2025. One key security measure is to block dependency lifecycle scripts such as 'preinstall', 'install ', and 'postinstall,' unless explicitly approved. Other measures prevent npm from automatically retrieving dependencies from Git repositories or remote URLs without permission.",
-      "whyItMatters": "",
-      "words": 149,
-      "url": "https://www.bleepingcomputer.com/news/security/malicious-npm-packages-evade-install-script-defenses-at-runtime/",
-      "source": "BleepingComputer",
-      "sourceSite": "bleepingcomputer.com",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/05/15/npm.jpg",
-      "published": "2026-09-20T14:11:21.000Z",
-      "capturedAt": "2026-09-20T15:35:51.685Z",
-      "tags": [
-        "Malware",
-        "Threat Actor"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1dhzu40",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "An undercover Google analyst infiltrated a notorious supply-chain hacking gang",
-      "brief": "Google’s threat intelligence group said it had a mole inside TeamPCP’s inner circle. Before two of its alleged members were arrested and charged in Australia last month, the hacker group known as TeamPCP carried out a hacking spree unlike any other in history. It tainted hundreds of open-source programs with its malware, stole developer accounts to perpetuate that software supply-chain hacking, and even released a Dune -themed self-spreading worm to automate the process, ultimately breaching more than a thousand companies. Now Google’s threat intelligence group has revealed that during a key moment of TeamPCP’s rampage, the company’s own undercover researcher had infiltrated the group—allowing Google to monitor the hacking spree from the inside, warn breach targets, and even help disrupt the group’s attempts to exploit those victims.",
-      "whyItMatters": "",
-      "words": 127,
-      "url": "https://arstechnica.com/security/2026/09/an-undercover-google-analyst-infiltrated-a-notorious-supply-chain-hacking-gang/",
-      "source": "Ars Technica",
-      "sourceSite": "arstechnica.com",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2216350484-1152x648.jpg",
-      "published": "2026-09-20T11:07:00.000Z",
-      "capturedAt": "2026-09-20T15:35:49.846Z",
-      "tags": [],
       "rewritten": false
     }
   ]
