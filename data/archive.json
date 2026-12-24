@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-23T18:44:58.495Z",
+  "updatedAt": "2026-12-24T01:11:53.612Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1vcr3q0",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "brief": "6 billion tokens Beyond the conversations: The data and evidence attackers left behind What these behind-the-scenes insights tell us about the evolution of agentic attacks How organizations can protect themselves against AI-powered attacks References In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories. We have identified hundreds of open attacker-controlled servers hosting AOFs. We examined their work files, configurations, and conversations with AI agents, giving a rare firsthand look at how attackers operate, what they’re targeting, and how they’re using AI.",
+      "whyItMatters": "",
+      "words": 123,
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "source": "Microsoft Security Blog",
+      "sourceSite": "microsoft.com",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-39.webp",
+      "published": "2026-12-23T22:22:29.000Z",
+      "capturedAt": "2026-12-24T01:11:53.612Z",
+      "tags": [
+        "Vulnerability",
+        "Exploit",
+        "Phishing"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0wkxr1y",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "brief": "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027. “Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring academic and industry perspectives together make him exceptionally well suited as the next leader of EECS,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing and the Panasonic Professor of Electrical Engineering and Computer Science. ”",
+      "whyItMatters": "",
+      "words": 92,
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "source": "MIT News — AI",
+      "sourceSite": "news.mit.edu",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc",
+      "published": "2026-12-23T14:40:00.000Z",
+      "capturedAt": "2026-12-24T01:11:52.390Z",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "rewritten": false
+    },
     {
       "id": "09bwpc7",
       "channel": "sec",
@@ -12816,49 +12858,6 @@
         "Artificial Intelligence",
         "Model",
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0x5ttuo",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "AI Hallucinations Nearly Triggered a US-China Military Confrontation",
-      "brief": "S. S. 49M Records Stolen According to CNN, four sources familiar with the episode say an intelligence report circulated through the military claiming a Chinese vessel in the Middle East was carrying components for a nuclear weapons program. The response was immediate. Armed boarding teams were preparing to move in, and military planes were already in the air.",
-      "whyItMatters": "",
-      "words": 58,
-      "url": "https://securityaffairs.com/199415/ai/ai-hallucination-nearly-triggered-a-us-china-military-confrontation.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://securityaffairs.com/wp-content/uploads/2026/09/image-56.png",
-      "published": "2026-09-20T13:44:39.000Z",
-      "capturedAt": "2026-09-21T03:46:06.495Z",
-      "tags": [
-        "Hack",
-        "Attack",
-        "Security"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1gp4bjc",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Generative artificial intelligence (AI) has made information retrieval easier and work faster. But i.. - 매일경제",
-      "brief": "Generative artificial intelligence (AI) has made information retrieval easier and work faster. But i.. 매일경제",
-      "whyItMatters": "",
-      "words": 15,
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zRzJvRVNuRGV3NS1xN1pzUU9jVmNRWkRvVVdRVEM5RHd2U0hCVWlmeWZPSkZYckdtcDdaYld5UU1nay1nQW9leWIyWQ",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-09-21T01:55:45.000Z",
-      "capturedAt": "2026-09-21T03:45:59.503Z",
-      "tags": [
-        "Artificial Intelligence",
-        "Generative"
       ],
       "rewritten": false
     }
