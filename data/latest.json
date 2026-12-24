@@ -1,47 +1,49 @@
 {
-  "generatedAt": "2026-12-24T01:11:53.612Z",
-  "nextUpdateAt": "2026-12-24T04:11:53.612Z",
+  "generatedAt": "2026-12-24T09:55:07.568Z",
+  "nextUpdateAt": "2026-12-24T12:55:07.568Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "0wkxr1y",
+      "id": "1usvj84",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "brief": "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027. “Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring academic and industry perspectives together make him exceptionally well suited as the next leader of EECS,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing and the Panasonic Professor of Electrical Engineering and Computer Science. ”",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "brief": "Last week, Google DeepMind released Gemini Helium . Gemini Helium is a fast, closed-weight multimodal model from Google for coding, subagents and high-volume work. 50 pricing but scores 5 points higher on the Artificial Analysis Intelligence Index . For developers, the practical change is fewer output tokens for the same measured intelligence. com chrome extension . TL;DR Size: 1,048,576-token context , shared by input, thinking and output. Runs on: Google’s cloud only, through its API and apps. There are no downloadable weights , so no local GPU, laptop or quantized option. 1 at xhigh thinking, up from 50 for Hydrogen. 5% for Hydrogen. 1% on SWE-sweep (mini-SWE harness), though that still leads its 3 listed peers. Best thing: Long-context retrieval improves sharply at an unchanged token price. Worst thing: xhigh is verbose. 1 Terra . What is Gemini Helium?",
       "whyItMatters": "",
-      "words": 92,
-      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-      "source": "MIT News — AI",
-      "sourceSite": "news.mit.edu",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc",
-      "published": "2026-12-23T14:40:00.000Z",
-      "capturedAt": "2026-12-24T01:11:52.390Z",
+      "words": 139,
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "",
+      "published": "2026-12-24T06:45:15.000Z",
+      "capturedAt": "2026-12-24T09:55:06.072Z",
       "tags": [
-        "Artificial Intelligence"
+        "Model",
+        "Claude",
+        "Gemini"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "1vcr3q0",
+      "id": "19dakqq",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-      "brief": "6 billion tokens Beyond the conversations: The data and evidence attackers left behind What these behind-the-scenes insights tell us about the evolution of agentic attacks How organizations can protect themselves against AI-powered attacks References In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories. We have identified hundreds of open attacker-controlled servers hosting AOFs. We examined their work files, configurations, and conversations with AI agents, giving a rare firsthand look at how attackers operate, what they’re targeting, and how they’re using AI.",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "brief": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. 2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
       "whyItMatters": "",
-      "words": 123,
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-      "source": "Microsoft Security Blog",
-      "sourceSite": "microsoft.com",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-39.webp",
-      "published": "2026-12-23T22:22:29.000Z",
-      "capturedAt": "2026-12-24T01:11:53.612Z",
+      "words": 38,
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg",
+      "published": "2026-12-24T09:24:16.000Z",
+      "capturedAt": "2026-12-24T09:55:07.568Z",
       "tags": [
         "Vulnerability",
         "Exploit",
-        "Phishing"
+        "Cyber"
       ],
       "rewritten": false
     }
