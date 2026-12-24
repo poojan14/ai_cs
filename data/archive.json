@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-24T09:55:07.568Z",
+  "updatedAt": "2026-12-24T18:23:24.623Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0r18saq",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
+      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog My New Book is out! 24 Million Customers KFC Japan has disclosed a data breach involving a cloud-based analytics service run by an external provider. 45 million members of the company’s mobile app, although KFC says this figure represents the population under investigation, not the confirmed number of victims.",
+      "whyItMatters": "",
+      "words": 63,
+      "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-46-scaled.png",
+      "published": "2026-12-24T17:54:34.000Z",
+      "capturedAt": "2026-12-24T18:23:24.623Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "166eevt",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "AI is giving people an extreme case of future shock",
+      "brief": "The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance. Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.",
+      "whyItMatters": "",
+      "words": 145,
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review — AI",
+      "sourceSite": "technologyreview.com",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "published": "2026-12-24T10:00:00.000Z",
+      "capturedAt": "2026-12-24T18:23:23.393Z",
+      "tags": [
+        "Artificial Intelligence",
+        "Model",
+        "Chatbot"
+      ],
+      "rewritten": false
+    },
     {
       "id": "19dakqq",
       "channel": "sec",
@@ -12815,49 +12859,6 @@
       "capturedAt": "2026-09-21T23:52:18.493Z",
       "tags": [
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1ej8f0t",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Cybercriminals Are Hiding New Malware in Torrents for Popular Films",
-      "brief": "Victims have been identified in Africa, including in Kenya and Uganda.",
-      "whyItMatters": "",
-      "words": 11,
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cybercriminals-hiding-new-malware-torrents-popular-films",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt850556f866500627/654a5a8e05eb4d040a046894/325351_DR23_Graphics_General_Large_Text_v1.png?width=720&quality=80&disable=upscale",
-      "published": "2026-09-21T19:11:26.000Z",
-      "capturedAt": "2026-09-21T19:52:44.730Z",
-      "tags": [
-        "Malware",
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1awbrho",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "From Enablement to Execution, Egypt’s AI Ecosystem Reaches Production Scale",
-      "brief": "Today, Egypt’s AI builders gathered in the Grand Egyptian Museum for a reception that highlighted the nation’s rapidly growing AI ecosystem — spanning AI natives, developers, researchers, startups and enterprises — building applications across industries. The event included a keynote from Paolo Guglielmini, vice president of EMEA at NVIDIA. Ahmed Mostafa, regional AI adoption lead for the Middle East and Africa at NVIDIA, delivered a session on “Why Accelerating Every Layer Matters,” exploring NVIDIA’s full-stack approach to AI development and deployment. The event also featured a panel moderated by Basil Fateen, head of startups for the Middle East and Africa at NVIDIA, with participation from startups across smart spaces, healthcare, cybersecurity and robotics. In Egypt, the NVIDIA Deep Learning Institute learner base grew more than tenfold in a single year.",
-      "whyItMatters": "",
-      "words": 130,
-      "url": "https://blogs.nvidia.com/blog/egypt-africa-ai-ecosystem/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/5696800-ent-egypt-ecosystem-blog-image.png",
-      "published": "2026-09-21T16:00:10.000Z",
-      "capturedAt": "2026-09-21T19:52:43.526Z",
-      "tags": [
-        "Model",
-        "Agent",
-        "Robot"
       ],
       "rewritten": false
     }
