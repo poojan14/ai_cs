@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-25T01:06:29.898Z",
+  "updatedAt": "2026-12-25T09:57:02.124Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1pk4m1w",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog My New Book is out! 1 million people. The incident involved an external cloud-based system used to manage administrative interactions with patients and residents, not the systems that store medical records. ” reads the notice of incident. “The incident was detected on 22 December 2026 during a check for cybersecurity threats. ”",
+      "whyItMatters": "",
+      "words": 66,
+      "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2016/06/Cybersecurity-Singapore.jpg",
+      "published": "2026-12-25T01:45:20.000Z",
+      "capturedAt": "2026-12-25T09:57:02.124Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Exploit"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "18yfgdp",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street - Nasdaq",
+      "brief": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street Nasdaq",
+      "whyItMatters": "",
+      "words": 16,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHEwcjNRNTdUVDVCNkdTN1NtN1BIc1dBOXdIcG9UZGhyR0UtV2ZDTmVuanppamFzTTU2ZE5YZG54d1FaLW1YR0tXVlBuN3VYQ1ExRHdoT1hYNl9hYVlyZDY5dTU2bWVPRG16MXBnV1RZdmV4cV9MVWNMdnAydGJNSlRqYVdTZ3NOaDdRZ3dfUmgtcGs4RHZ1RUpFVVhIOVRQNTlGMk1BOWFFZ3VwUVE",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-25T09:30:00.000Z",
+      "capturedAt": "2026-12-25T09:56:58.509Z",
+      "tags": [
+        "Artificial Intelligence"
+      ],
+      "rewritten": false
+    },
     {
       "id": "1dylkhv",
       "channel": "sec",
@@ -12815,50 +12857,6 @@
         "Model",
         "Openai",
         "Anthropic"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0813zo2",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "CISA alerts of active exploitation of three Linux kernel flaws",
-      "brief": "S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that hackers are exploiting three Linux kernel vulnerabilities, one of them rated critical. The three security issues were added separately last week and have severity ratings ranging from medium to critical. One of them, tracked as CVE-2025-39964, existed in the Linux kernel for 14 years. CISA marked all three flaws with the highest priority for federal agencies, ordering them to apply available security updates and mitigations by the end of today. CISA says [ 1 , 2 ] the vulnerabilities have been exploited in attacks but has not revealed any details about the incidents or the nature of the threat actors. Offensive security company STAR Labs found CVE-2025-39964, saying that its researchers found the issue with no help from an AI system. They demonstrated the vulnerability by achieving privilege escalation and container escape in Google’s kernelCTF.",
-      "whyItMatters": "",
-      "words": 145,
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-alerts-of-active-exploitation-of-three-linux-kernel-flaws/",
-      "source": "BleepingComputer",
-      "sourceSite": "bleepingcomputer.com",
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/01/13/CISA.jpg",
-      "published": "2026-09-21T20:12:17.000Z",
-      "capturedAt": "2026-09-22T03:43:29.889Z",
-      "tags": [
-        "Hack",
-        "Exploit",
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0bjeu37",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "How we made the first comprehensive map of deaths along the US border’s “virtual wall”",
-      "brief": "We analyzed whether nearly 4,000 migrant deaths occurred within sight of the US government’s surveillance towers. Here’s our methodology. Our 15-month investigation into death and surveillance along the US-Mexico border began with a simple question: Why did so many people die near government surveillance towers meant to help track and apprehend them? This story is part of Dying on Camera , a collaboration between MIT Technology Review and Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . To answer that question, we looked through thousands of pages of government documents, visited the border multiple times, and interviewed more than 45 people, including current and former White House advisors, presidential appointees, Border Patrol agents, medical examiners, sheriffs, humanitarian volunteers, and employees of tech companies.",
-      "whyItMatters": "",
-      "words": 147,
-      "url": "https://www.technologyreview.com/2026/09/21/1144161/border-towers-surveillance-methodology/",
-      "source": "MIT Technology Review — AI",
-      "sourceSite": "technologyreview.com",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/Map-thumbnail-16_9-2.png",
-      "published": "2026-09-21T12:00:00.000Z",
-      "capturedAt": "2026-09-22T03:43:27.800Z",
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "Agent"
       ],
       "rewritten": false
     }
