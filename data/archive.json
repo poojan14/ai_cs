@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-24T18:23:24.623Z",
+  "updatedAt": "2026-12-25T01:06:29.898Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1dylkhv",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "brief": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "whyItMatters": "",
+      "words": 50,
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz_wp6YBKMmPFAlc5eY-ARBE8WqhQZfFZbLPD79F-ICwpld3yoKvdQLNRiQViVNnacc-spyF9dgHw5S2iTuONAyDifHff5Svq6KYrcGpdov-dX3-HhafdHhg46LpVhwERN7eMPXHXqFVEBvC2mLuCUV0IwsAAyC8BvaoB0OYBK1AbE466nA032X4tlkb5O/s1600/papercut-hacks.jpg",
+      "published": "2026-12-24T16:02:30.000Z",
+      "capturedAt": "2026-12-25T01:06:29.898Z",
+      "tags": [
+        "Exploit",
+        "Patch",
+        "Zero-Day"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0p5i5uv",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "brief": "Delegates from nearly 200 countries gathered in Antalya, Türkiye, for COP31, the United Nations Climate Change Conference, and this year’s attendance record hit an all-time high. N. history. However, while tens of thousands of government officials, experts, business representatives, and activists gathered for the summit on Nov. 9-20, many leaders of the world’s largest economies, including the president of the United States, were absent. The conference also ended without a final agreement on climate action, mainly because countries failed to settle key disputes over phasing out fossil fuels. However, progress was made on several fronts, some with members of the MIT delegation in the lead. From climate finance and carbon markets to clean energy innovation, MIT faculty, researchers, staff, and alumni brought actionable research-informed perspectives to global climate and energy discussions that led to substantive progress.",
+      "whyItMatters": "",
+      "words": 136,
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT News — AI",
+      "sourceSite": "news.mit.edu",
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo",
+      "published": "2026-12-24T16:40:00.000Z",
+      "capturedAt": "2026-12-25T01:06:28.084Z",
+      "tags": [
+        "Model"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0r18saq",
       "channel": "sec",
@@ -12816,48 +12858,6 @@
       "tags": [
         "Anthropic",
         "Claude",
-        "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "15a5jbj",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Contagious Interview Campaign Compromises 30,000 Devices, Steals $10.71M in Crypto",
-      "brief": "The North Korean threat actors behind the Contagious Interview campaign have compromised at least 30,000 devices located in more than 100 countries and siphoned funds or account credentials from over 7,000 cryptocurrency wallets, according to a new joint cybersecurity advisory. The primary targets of the campaign are individual web designers, engineers, and specialists in cryptocurrency,",
-      "whyItMatters": "",
-      "words": 55,
-      "url": "https://thehackernews.com/2026/09/contagious-interview-campaign.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjuVP0IzjchtSeuT6WwQHPupLynSiYhe7KinKtQVVE_EgFE5iG9SWV4HrgseuXaSUo-TaamFPzHl6SCnUPsbz29nzEo1BJeZVE4VB43KdMBmKEld7snbryRJIeIIAmiRZNEhFCJ-58klU6qGrvwg2Hn26FtkHv1s4cAj_zX9AWmdeym2-d4hScWr9dLiOY/s1600/exec.jpg",
-      "published": "2026-09-21T17:19:00.000Z",
-      "capturedAt": "2026-09-21T23:52:21.139Z",
-      "tags": [
-        "Cyber",
-        "Security",
-        "Threat Actor"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0e28t2z",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Muse, Meta's extraordinarily privileged AI assistant, has a serious 0-day",
-      "brief": "A simple ClickFix attack is only one way to completely hijack the new agent. ” A zero-day vulnerability that gives locally run apps and terminal commands complete control of the agent raises serious doubts. Further raising questions, Amazon on Sunday began blocking Muse from its site. Meta introduced Muse a few weeks ago. ” The macOS app (curiously, there’s no Windows version) also works with a user’s WhatsApp, email, calendar, and social media accounts. When a task requires a tool that doesn’t exist, Muse creates one on the fly.",
-      "whyItMatters": "",
-      "words": 89,
-      "url": "https://arstechnica.com/security/2026/09/muse-metas-extraordinarily-privileged-ai-assistant-has-a-serious-0-day/",
-      "source": "Ars Technica",
-      "sourceSite": "arstechnica.com",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/ai-agent-hacking-1152x648.jpg",
-      "published": "2026-09-21T22:24:38.000Z",
-      "capturedAt": "2026-09-21T23:52:18.493Z",
-      "tags": [
         "Agent"
       ],
       "rewritten": false
