@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-26T09:29:17.792Z",
+  "updatedAt": "2026-12-26T17:25:40.789Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0pruhkl",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog My New Book is out! 24 Million Customers Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In November 2026, the company’s telemetry flagged unknown code inside a Windows service on a machine in Japan. Over the next two weeks that code wrote a stream of new files to disk, from sideloading loaders to keyloggers and browser credential tools. The cybersecurity firm ties the malware to North Korea-linked Lazarus APT Group, also known as Hidden Cobra .",
+      "whyItMatters": "",
+      "words": 106,
+      "url": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-50.png?resize=1024%2C572&ssl=1",
+      "published": "2026-12-26T14:24:13.000Z",
+      "capturedAt": "2026-12-26T17:25:40.789Z",
+      "tags": [
+        "Hack",
+        "Malware",
+        "Cyber"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1vh7xl6",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "brief": "In 2025, the big question was which AI model to use. In 2026, the question changed. Which parts do you need around, under and instead of that model? The numbers show the shift. On GitHub, agents now start more than 40% of pull requests , up from 17% in March. On OpenRouter, open-weight models handle 78% of tokens . In November, a proof of the Riemann Hypothesis was certified by the Lean community . Its author says he found it working with Claude . This guide covers 20 AI technologies behind that change. For each one, you get how it works, the best models and tools, and where it breaks. Key Takeaways Specialized models are replacing general-purpose LLMs for routing, tables, robots and proofs. The harness can move agent scores as much as the model does. Open weights win on volume, while closed models keep most of the spend.",
+      "whyItMatters": "",
+      "words": 149,
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-technologies-2026-01-decision-models.png",
+      "published": "2026-12-26T11:16:24.000Z",
+      "capturedAt": "2026-12-26T17:25:39.000Z",
+      "tags": [
+        "Model",
+        "Openai",
+        "Anthropic"
+      ],
+      "rewritten": false
+    },
     {
       "id": "05ls2bb",
       "channel": "sec",
@@ -12805,49 +12849,6 @@
         "Model",
         "Chatbot",
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0wp0agl",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Chaotic Eclipse Released BigDiskBuster, A PoC For Windows Defender Update DoS Zero-Day",
-      "brief": "S. S. CISA adds Linux Kernel flaws to its Known Exploited Vulnerabilities catalog Security researcher Chaotic Eclipse , also known as INFINITE NIGHTMARE, MSNightmare and Nightmare-Eclipse, released a new zero-day exploit targeting Microsoft Defender. The researcher named the exploit BigDiskBuster, it triggers a Denial of Service Vulnerability in Windows Defender Update. The security researcher claims to have developed BigDiskBuster, a proof-of-concept that can block Microsoft Defender from receiving platform and signature updates. ” wrote the expert. ” Chaotic Eclipse says the technique works across supported Windows versions, although the current PoC is still buggy and needs further development. In September, Chaotic Eclipse released multiple zero-day exploits targeting Nvidia ( GreenSection ) and Microsoft Defender ( ShieldCrash ).",
-      "whyItMatters": "",
-      "words": 117,
-      "url": "https://securityaffairs.com/199538/hacking/chaotic-eclipse-released-bigdiskbuster-a-poc-for-windows-defender-update-dos-zero-day.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-61.png?resize=1024%2C412&ssl=1",
-      "published": "2026-09-22T14:04:00.000Z",
-      "capturedAt": "2026-09-22T23:33:53.837Z",
-      "tags": [
-        "Breach",
-        "Hack",
-        "Malware"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1y2w8xv",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Poitras Center to fuel early careers of 50 young scientists dedicated to psychiatric disorders research",
-      "brief": "Patricia and James Poitras ’63, longtime MIT supporters, have launched a fellowship program for graduate students and postdocs studying major mental illness, expanding their MIT philanthropy to directly support early-career scientists. The commitment establishes 50 two-year fellowships through the Poitras Center for Psychiatric Disorders Research at MIT’s McGovern Institute for Brain Research. Five fellowships will be awarded every year for the next decade, creating a long-term talent pipeline focused specifically on psychiatric disorders. The $10 million gift is the latest in a series of philanthropic investments from the Poitras family to strengthen MIT’s capacity to address the growing burden of severe depression and anxiety, bipolar disorder, schizophrenia, and other complex psychiatric conditions. “Pat and Jim have remained steadfast in their decades-long commitment to bold research that can transform mental wellness,” says Robert Desimone, director of the McGovern Institute and head of the Poitras Center. ”",
-      "whyItMatters": "",
-      "words": 145,
-      "url": "https://news.mit.edu/2026/poitras-center-to-fuel-early-careers-50-young-scientists-psychiatric-disorders-research-0922",
-      "source": "MIT News — AI",
-      "sourceSite": "news.mit.edu",
-      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202609/mit-mcgovern-poitras-fellows.jpg?itok=c7br6l9h",
-      "published": "2026-09-22T19:00:00.000Z",
-      "capturedAt": "2026-09-22T23:33:52.352Z",
-      "tags": [
-        "Artificial Intelligence",
-        "Anthropic"
       ],
       "rewritten": false
     }
