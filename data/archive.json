@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-25T18:25:05.769Z",
+  "updatedAt": "2026-12-26T00:56:56.514Z",
   "count": 600,
   "stories": [
+    {
+      "id": "18y8l9b",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "From the Russian Business Network to Modern Cybercrime Empires",
+      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog My New Book is out! 24 Million Customers The Russian Business Network (RBN) was one of the earliest examples of cybercrime operating as an organized industry. Long before ransomware became a global business, RBN provided infrastructure and services used by criminals involved in phishing, malware distribution, spam and identity theft. Its history is particularly interesting because it sits at the intersection of cybercrime, organized criminal networks and geopolitical interests. RBN was not simply a hosting provider used by hackers. It became a symbol of how criminal infrastructure could support large-scale attacks while operating in an environment where law enforcement intervention was limited.",
+      "whyItMatters": "",
+      "words": 116,
+      "url": "https://securityaffairs.com/206387/cyber-crime/from-the-russian-business-network-to-modern-cybercrime-empires.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-48.png?resize=683%2C1024&ssl=1",
+      "published": "2026-12-25T19:02:42.000Z",
+      "capturedAt": "2026-12-26T00:56:56.514Z",
+      "tags": [
+        "Hack",
+        "Ransomware",
+        "Malware"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1nydsmh",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "brief": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it. I’m calling it “pace-quitting,” and I believe the trend will continue into 2027. The wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face , the popular platform for sharing AI models. It was proof that AI escaping human control was no longer a hypothetical risk.",
+      "whyItMatters": "",
+      "words": 134,
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch — AI",
+      "sourceSite": "techcrunch.com",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "published": "2026-12-25T23:25:29.000Z",
+      "capturedAt": "2026-12-26T00:56:55.279Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "1ts165l",
       "channel": "sec",
@@ -12811,50 +12851,6 @@
       "capturedAt": "2026-09-22T20:58:00.513Z",
       "tags": [
         "Chatbot"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1kzx3s1",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Unmasking EvilTokens: Getting to the root of device code phishing",
-      "brief": "In this article What is device code phishing? EvilTokens platform and operations EvilTokens phishing emails Mitigation and protection guidance Microsoft Defender XDR detections Hunting queries Following its emergence in February 2026, EvilTokens quickly became one of the most widely used phishing-as-a-service (PhaaS) platforms, providing cybercriminals with AI capabilities for tailoring phishing lures and analyzing compromised inboxes to identify high-value targets. This AI-powered cybercrime platform facilitated sophisticated business email compromise (BEC) campaigns that compromised more than 12,000 inboxes in over 10,000 organizations worldwide. EvilTokens enabled threat actors to abuse the device code authentication flow, steal tokens, and compromise organizational accounts at scale using an AI-driven infrastructure and automating multiple parts of the attack chain. The toolkit offered a plethora of prebuilt phishing templates and landing pages with an AI-powered assistant to aid in structuring target-specific emails.",
-      "whyItMatters": "",
-      "words": 135,
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/22/unmasking-eviltokens-getting-to-the-root-of-device-code-phishing/",
-      "source": "Microsoft Security Blog",
-      "sourceSite": "microsoft.com",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/09/Fig1-EvilTokens-Telegram-bot-1.jpg",
-      "published": "2026-09-22T15:00:00.000Z",
-      "capturedAt": "2026-09-22T16:26:54.535Z",
-      "tags": [
-        "Breach",
-        "Malware",
-        "Vulnerability"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "05b36o2",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "NVIDIA Isaac ROS 5.0 Advances Agentic, Open Source Robotics Development",
-      "brief": "To build and deploy sophisticated robotics applications that can perceive, reason and act in dynamic environments, developers need new physical AI models and tools. The ROS open framework is a project from Open Robotics that helps humans build robots. 0 — a collection of GPU-accelerated packages built on ROS, released today at the ROSCon conference in Toronto, Canada — helps humans and AI agents build robots together. The release introduces new agentic workflows and platform support to help developers build, customize and deploy robotics applications faster. ROS provides the open source foundation for much of modern robotics development, giving developers common tools, libraries and standards for building and connecting robot applications. 3 million ROS users, helping developers build high-performance robotics applications using free, familiar, open source tools.",
-      "whyItMatters": "",
-      "words": 127,
-      "url": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/robotics-blog-corp-blog-ROSCon26-1920x1080-1.jpeg",
-      "published": "2026-09-22T12:00:41.000Z",
-      "capturedAt": "2026-09-22T16:26:53.185Z",
-      "tags": [
-        "Model",
-        "Agent",
-        "Robot"
       ],
       "rewritten": false
     }
