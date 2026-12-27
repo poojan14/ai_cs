@@ -1,47 +1,48 @@
 {
-  "generatedAt": "2026-12-27T04:41:41.180Z",
-  "nextUpdateAt": "2026-12-27T07:41:41.180Z",
+  "generatedAt": "2026-12-27T12:46:27.998Z",
+  "nextUpdateAt": "2026-12-27T15:46:27.998Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "0qxgho6",
+      "id": "1ha8v9v",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’? - South China Morning Post",
-      "brief": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’? South China Morning Post",
+      "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
+      "brief": "9M-parameter reasoning model with open weights. 0 license . The name is far bigger than the model. For developers, the value is a full small-model training recipe that is open to inspect. 0. All scores are self-reported. 9M parameters (dense), 2,048-token context. Runs on: No official hardware requirement. 6 MB (F16). The author suggests Q4_K_M for edge and mobile. Performance: Strong on GSM8K for its size, close to guessing on several commonsense tests. 40% on SciQ, where the prompt includes a supporting passage. 00% on MATH-500, or 20 of 500 problems. Best thing: Training code, weights and raw results are public. Worst thing: No independent replication found, and no published command for the GSM8K run. What is Superintelligence 1? 9M-parameter, text-only language model from CyberTofue that writes reasoning steps before answering. Weights sit on Hugging Face under the plasmova account . 0 followed on December 26.",
       "whyItMatters": "",
-      "words": 17,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjJqRXdPRy1VbTl2eEx3bVZMc2k4ZU1KY3ZhcjhpVFp1Z2lhZXFwcTBELWs5N1BQUWxJSWUxZXA0WlhSWmw2YThYT2xJeWdwNFZTcDFDSFl6SFBBc3lYS0Z4V3FkR0dxRGdkOF9jV3Q1VkZ5eXZOLUcyemlqLTlJUWhqZVJpN3EtZ2FlVlFmZndvOUxvRWNUbnA5QVNiS2UzTHI1bWhHM2jSAagBQVVfeXFMTVNuWmtwMk1IRUtlOXlHT3pXQ0FCeHhBaldpSVJKY25uZEJFTkRoRFJIZzVVRFFkRjRUN0FtQW4wdU55Ti0wN0VCVmM1UFlRRGdYOF8teXF5TENOTFhJeWpsVzVORnVTdzEtS0JEcGRKRmk0ZXRqT3IwZEpWa2hDRlQwUEpodzczVC14NllBQjR5LXFzZ2JOYm9QclFILUhVc013SWg0TF8t",
-      "source": "Reuters Technology (Google News)",
-      "sourceSite": "news.google.com",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "published": "2026-12-27T03:30:08.000Z",
-      "capturedAt": "2026-12-27T04:41:39.450Z",
+      "words": 146,
+      "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "https://www.youtube.com/embed/b4HmgSu-SDM",
+      "published": "2026-12-27T10:47:20.000Z",
+      "capturedAt": "2026-12-27T12:46:26.590Z",
       "tags": [
-        "Agent"
+        "Model",
+        "Training Data"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "1xcokc6",
+      "id": "0sgpijq",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
-      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening on a regular TCP port. It does not depend on netfilter or special socket configurations. The research , published on December 24, 2026, builds on his earlier work on NoisyTCP (CVE-2026-99288). The new study presents an exploit chain that combines a race condition in TCP connection handling with an information leak that helps bypass Kernel Address Space Layout Randomization (KASLR).",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "brief": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. The company says it patched the vulnerability and that the incident did not impact customer funds or its corporate operations. Early Friday morning, blockchain researcher MLM reported on Telegram that there were withdrawals of approximately $80 million in cryptocurrency from Coinbase over several hours. The withdrawals consisted primarily of USDC, a stablecoin pegged to the US dollar, as well as some Coinbase Wrapped Bitcoin (cbBTC). 76 million. 68 million DAI.",
       "whyItMatters": "",
-      "words": 131,
-      "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-51.png?resize=1024%2C576&ssl=1",
-      "published": "2026-12-26T18:02:12.000Z",
-      "capturedAt": "2026-12-27T04:41:41.180Z",
+      "words": 101,
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "sourceSite": "bleepingcomputer.com",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
+      "published": "2026-12-26T15:32:34.000Z",
+      "capturedAt": "2026-12-27T12:46:27.998Z",
       "tags": [
-        "Hack",
         "Vulnerability",
-        "Exploit"
+        "Exploit",
+        "Threat Actor"
       ],
       "rewritten": false
     }
