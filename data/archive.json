@@ -1,7 +1,50 @@
 {
-  "updatedAt": "2026-12-27T12:46:27.998Z",
+  "updatedAt": "2026-12-27T19:27:30.871Z",
   "count": 600,
   "stories": [
+    {
+      "id": "0fii5qe",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Russia Suspected of GPS Spoofing Against Thousands of British Flights",
+      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog Russia is suspected of GPS spoofing British passenger planes, and the activity has continued for a year without most passengers knowing. Aviation intelligence firm SkAI Data Services has collected the data, now reported by The Telegraph. The figures suggest this is more than a series of random incidents. ” reads the report published by The Telegraph. ”",
+      "whyItMatters": "",
+      "words": 71,
+      "url": "https://securityaffairs.com/206627/cyber-warfare-2/russia-suspected-of-gps-spoofing-against-thousands-of-british-flights.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://securityaffairs.com/wp-content/uploads/2026/12/image-53.png",
+      "published": "2026-12-27T17:24:59.000Z",
+      "capturedAt": "2026-12-27T19:27:30.871Z",
+      "tags": [
+        "Hack",
+        "Attack",
+        "Security"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "1x1eupp",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "𝐇𝐮𝐦𝐚𝐧 𝐡𝐢𝐬𝐭𝐨𝐫𝐲 “Today, as the world races to conquer new frontiers in artificial intelligence, robotics and other emerging technologies, Turkana holds some of the earliest evidence of the ingenuity that set humanity on this remarkable journey of innovation. If the world wants to understand where the story of technology began, it must come to Turkana.\" ~President William Samoei Ruto - Facebook",
+      "brief": "𝐇𝐮𝐦𝐚𝐧 𝐡𝐢𝐬𝐭𝐨𝐫𝐲 “Today, as the world races to conquer new frontiers in artificial intelligence, robotics and other emerging technologies, Turkana holds some of the earliest evidence of the ingenuity that set humanity on this remarkable journey of innovation. \" ~President William Samoei Ruto Facebook",
+      "whyItMatters": "",
+      "words": 44,
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNUkdSS2F3Z2QzbmpZLXVTb2x2bFZ3SF82cDRteWFwek9ibWgxU21FVjc3eWNGOF9jRkJWRGNHbTFabk9aVjh5LW9UcXZYSFE1c2RIdjhVZG5LMnprWUNCZm56Y3JqN0dDVEZCQkEyc1ZBdHozNXFSaEs1QUdPanU2TDZSRU5rZTdTb1gwcWxnSk1mWEhBWjI3b2c2NHBCdE9FVFJBVG51c2F5eHZOaUZ6MGJ6SFQ0TVp5RGVJdmIwZ1IwV1d5dTRZemxqUkx2cEtEZ0JEUERRdEdvdkVIRWpGaUZsc2ppWndyRWZQN3dIWGptUlVJc1ZVUlZhWTFVdVpXOXRqeV92bUZEQmVHMjh0R0ptV3hNamF5ZV9FWklkWnlSSGUtMV9nV0FtellTYVc2U0YxaXZZQzhCcjhaVGZwZW8xRmpEWlYwTl9EMENGa2JaSDFOSFpma2puLVhlenNiY1ZzR1JYb0VyQUQ4TlVwdlJ0dXp0TkU3RmxkLVVYaHhtY0lMYWJpZmx0bHF6SDg",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-27T19:01:12.000Z",
+      "capturedAt": "2026-12-27T19:27:29.574Z",
+      "tags": [
+        "Artificial Intelligence",
+        "Robot"
+      ],
+      "rewritten": false
+    },
     {
       "id": "0sgpijq",
       "channel": "sec",
@@ -12801,49 +12844,6 @@
       "capturedAt": "2026-09-24T03:33:50.274Z",
       "tags": [
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0cr273w",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Reimagining the SOC for the agentic era in Microsoft Defender",
-      "brief": "The physics of cybersecurity are changing. So must the security operations center (SOC). Cyberattackers are using agents to automate execution at unprecedented scale. What once required entire teams now requires a single operator and an agent framework. That shift has exposed a hard truth: security cannot operate at AI speed when protection and operations are built as separate systems. Every handoff, integration, and boundary slows defenders down. Agents inherit that complexity. For agentic security to work, the industry needs a different model. It needs a modern cyber stack with the breadth to see across the environment and the depth to investigate and act. Security operations and native protection must function as one system. This is the integrated security operations center (ISOC).",
-      "whyItMatters": "",
-      "words": 121,
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/09/23/reimagining-the-soc-for-the-agentic-era-in-microsoft-defender/",
-      "source": "Microsoft Security Blog",
-      "sourceSite": "microsoft.com",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/09/Picture4.jpg",
-      "published": "2026-09-23T16:00:00.000Z",
-      "capturedAt": "2026-09-23T21:11:42.638Z",
-      "tags": [
-        "Breach",
-        "Cyber",
-        "Attack"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1gi55nf",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Anthropic’s biolab made a discovery it’s comparing to Crispr",
-      "brief": "’ Anthropic says its AI Claude has “autonomously discovered” a new enzyme system similar to machinery behind the powerful gene-editing tool Crispr. It’s the first result from Anthropic’s newly-launched wet lab and an early test of Claude’s usefulness for science as the company prepares to go public. The company says Claude found the enzyme system after searching through a massive database of DNA sequences, adding that its scientists’ involvement was limited to the initial prompt and lab work. Over 21 hours, Anthropic said nearly 950 Claude agents worked through 210 million tokens before one spotted an unusual repeating pattern in the dataset and flagged for human review. Further analysis and lab testing revealed “a previously uncharacterized enzyme system found in bacteriophages,” a type of virus that infects bacteria.",
-      "whyItMatters": "",
-      "words": 128,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/999470/anthropic-biolab-claude-crispr",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKB364_CLAUDE_2_C_96d15c-2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "2026-09-23T18:00:00.000Z",
-      "capturedAt": "2026-09-23T21:11:40.917Z",
-      "tags": [
-        "Anthropic",
-        "Claude"
       ],
       "rewritten": false
     }
