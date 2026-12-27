@@ -1,46 +1,47 @@
 {
-  "generatedAt": "2026-12-26T21:28:20.446Z",
-  "nextUpdateAt": "2026-12-27T00:28:20.446Z",
+  "generatedAt": "2026-12-27T04:41:41.180Z",
+  "nextUpdateAt": "2026-12-27T07:41:41.180Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "1j82ii4",
+      "id": "0qxgho6",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "brief": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a study recently published in Science . 7. ”",
+      "title": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’? - South China Morning Post",
+      "brief": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’? South China Morning Post",
       "whyItMatters": "",
-      "words": 34,
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-      "published": "2026-12-26T18:25:12.000Z",
-      "capturedAt": "2026-12-26T21:28:19.571Z",
+      "words": 17,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjJqRXdPRy1VbTl2eEx3bVZMc2k4ZU1KY3ZhcjhpVFp1Z2lhZXFwcTBELWs5N1BQUWxJSWUxZXA0WlhSWmw2YThYT2xJeWdwNFZTcDFDSFl6SFBBc3lYS0Z4V3FkR0dxRGdkOF9jV3Q1VkZ5eXZOLUcyemlqLTlJUWhqZVJpN3EtZ2FlVlFmZndvOUxvRWNUbnA5QVNiS2UzTHI1bWhHM2jSAagBQVVfeXFMTVNuWmtwMk1IRUtlOXlHT3pXQ0FCeHhBaldpSVJKY25uZEJFTkRoRFJIZzVVRFFkRjRUN0FtQW4wdU55Ti0wN0VCVmM1UFlRRGdYOF8teXF5TENOTFhJeWpsVzVORnVTdzEtS0JEcGRKRmk0ZXRqT3IwZEpWa2hDRlQwUEpodzczVC14NllBQjR5LXFzZ2JOYm9QclFILUhVc013SWg0TF8t",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2026-12-27T03:30:08.000Z",
+      "capturedAt": "2026-12-27T04:41:39.450Z",
       "tags": [
-        "Chatbot"
+        "Agent"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "0b5uspt",
+      "id": "1xcokc6",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "brief": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+      "brief": "S. S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog My New Book is out! THE CYBERCRIME FACTORY: The New Illegal Industry at the Crossroads of Cybercrime, Geopolitics and Artificial Intelligence The security researcher Hyunwoo Kim has demonstrated a way to gain remote root access to a Linux system by exploiting flaws in its TCP implementation. The attack requires no authentication and can target a service listening on a regular TCP port. It does not depend on netfilter or special socket configurations. The research , published on December 24, 2026, builds on his earlier work on NoisyTCP (CVE-2026-99288). The new study presents an exploit chain that combines a race condition in TCP connection handling with an information leak that helps bypass Kernel Address Space Layout Randomization (KASLR).",
       "whyItMatters": "",
-      "words": 60,
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source": "The Hacker News",
-      "sourceSite": "thehackernews.com",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
-      "published": "2026-12-26T08:47:44.000Z",
-      "capturedAt": "2026-12-26T21:28:20.446Z",
+      "words": 131,
+      "url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/12/image-51.png?resize=1024%2C576&ssl=1",
+      "published": "2026-12-26T18:02:12.000Z",
+      "capturedAt": "2026-12-27T04:41:41.180Z",
       "tags": [
-        "Breach",
-        "Attack"
+        "Hack",
+        "Vulnerability",
+        "Exploit"
       ],
       "rewritten": false
     }
