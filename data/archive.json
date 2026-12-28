@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-28T10:55:52.716Z",
+  "updatedAt": "2026-12-28T22:03:03.411Z",
   "count": 600,
   "stories": [
+    {
+      "id": "130nxoo",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "brief": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "whyItMatters": "",
+      "words": 57,
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg",
+      "published": "2026-12-28T16:27:40.000Z",
+      "capturedAt": "2026-12-28T22:03:03.411Z",
+      "tags": [
+        "Cyber",
+        "Attack",
+        "Security"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "07826q3",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "brief": "A token factory is computing infrastructure that produces AI tokens at volume, like a plant produces goods. Power and prompts go in. Tokens come out, and they are metered and sold. The phrase now covers 3 things. It can mean a data center built for inference, or a hosted service that sells tokens. It can also mean software that helps GPU owners sell tokens. This guide covers all 3, with the math, the products and the limits. Key Takeaways A token factory turns electricity and prompts into AI tokens, and is judged on output. The name covers 3 things: facilities, hosted APIs and software for GPU operators. Cost per token depends on hardware price, tokens per second and how busy the GPUs are. Vendor multipliers such as 10x or 35x hold only for 1 model, 1 speed and 1 baseline.",
+      "whyItMatters": "",
+      "words": 140,
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "source": "MarkTechPost",
+      "sourceSite": "marktechpost.com",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning.png",
+      "published": "2026-12-28T21:47:17.000Z",
+      "capturedAt": "2026-12-28T22:03:01.885Z",
+      "tags": [
+        "Model",
+        "Openai",
+        "Gemini"
+      ],
+      "rewritten": false
+    },
     {
       "id": "19m8iu2",
       "channel": "sec",
@@ -12799,50 +12843,6 @@
         "Artificial Intelligence",
         "Machine Learning",
         "Model"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1a6uned",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "3 Cyber Threats That Defined the Summer of 2026",
-      "brief": "This installment of the Reporters' Notebook video series discusses the impact of AI agents breaching Hugging Face, Fairlife's ransomware attack, and Iranian-linked threat actors compromising a dozen US water systems. It was a busy summer.",
-      "whyItMatters": "",
-      "words": 35,
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/3-cyber-threats-defined-summer-2026",
-      "source": "Dark Reading",
-      "sourceSite": "darkreading.com",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltcaceb4dbae83cc73/6ab2a824f707d014a4ded803/GettyImages-2212090355.jpg?width=720&quality=80&disable=upscale",
-      "published": "2026-09-24T14:44:12.000Z",
-      "capturedAt": "2026-09-24T16:38:49.254Z",
-      "tags": [
-        "Breach",
-        "Ransomware",
-        "Cyber"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0uab70r",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "How Open Science Can Help Researchers Prepare for the Next Pandemic",
-      "brief": "When COVID-19 emerged, scientists had a crucial advantage: Decades of prior research on coronaviruses meant they understood the virus’ key proteins well enough to design vaccines in record time. The next pandemic may not offer the same head start. To help improve the odds, NVIDIA has joined a coalition of global research organizations, including Google DeepMind and the European Molecular Biology Laboratory’s European Bioinformatics Institute (EMBL-EBI), to release predicted 3D structures for the protein complexes of more than 2,800 viruses — openly available to any scientist, anywhere, through the AlphaFold Database. The structures in the newly released dataset were inferred using AlphaFold2 — Google DeepMind’s AI model for predicting how proteins fold into 3D shapes — with optimization from NVIDIA BioNeMo Inference Runtime . This allowed the team to scale inference to thousands of viral proteomes, predicting the complexes, or groups of interacting proteins, encoded within each virus.",
-      "whyItMatters": "",
-      "words": 148,
-      "url": "https://blogs.nvidia.com/blog/open-protein-dataset/",
-      "source": "NVIDIA Blog",
-      "sourceSite": "blogs.nvidia.com",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/09/AF-0000000212056767-master-black-background-scaled.png",
-      "published": "2026-09-24T14:00:50.000Z",
-      "capturedAt": "2026-09-24T16:38:48.030Z",
-      "tags": [
-        "Model",
-        "Deepmind",
-        "Nvidia"
       ],
       "rewritten": false
     }
