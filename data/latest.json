@@ -1,47 +1,48 @@
 {
-  "generatedAt": "2026-12-29T06:12:54.573Z",
-  "nextUpdateAt": "2026-12-29T09:12:54.573Z",
+  "generatedAt": "2026-12-29T16:58:37.099Z",
+  "nextUpdateAt": "2026-12-29T19:58:37.099Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "0cdkh7n",
+      "id": "04miaxe",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "2026 was the year that AI changed security forever",
-      "brief": "The good, the bad, and the hype of AI’s role in today’s security regimens. The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent .",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "brief": "If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude’s office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude’s Version) is a little more malleable than the enterprise software we’re used to. You can open a new doc and start typing yourself, or you can give Claude some instructions to fill the blank page. You can turn a Claude chat into a doc, or you can turn a doc into a slide deck with a prompt.",
       "whyItMatters": "",
-      "words": 147,
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "sourceSite": "arstechnica.com",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "published": "2026-12-28T13:00:38.000Z",
-      "capturedAt": "2026-12-29T06:12:52.718Z",
+      "words": 150,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200",
+      "published": "2026-12-29T13:00:00.000Z",
+      "capturedAt": "2026-12-29T16:58:35.519Z",
       "tags": [
-        "Agent"
+        "Chatbot",
+        "Claude"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "1nglnak",
+      "id": "0bqqzrg",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "brief": "One of Europe’s largest hacker gatherings became the target of a cyberattack after an unidentified attacker hijacked the Chaos Computer Club’s communications system, sending thousands of fake security warnings urging participants to stay away from its annual conference in Hamburg. The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees, according to screenshots shared online by recipients. Some were instructed not to travel to Hamburg, while those already in the city were urged to leave immediately. The messages also claimed that recipients would be denied entry to the conference and included a slogan calling for Palestinian freedom. The German hacker association said the warnings were fabricated and that it had found no evidence of data theft.",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "brief": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
       "whyItMatters": "",
-      "words": 130,
-      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "source": "The Record",
-      "sourceSite": "therecord.media",
-      "image": "http://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg",
-      "published": "2026-12-28T17:15:00.000Z",
-      "capturedAt": "2026-12-29T06:12:54.573Z",
+      "words": 59,
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg",
+      "published": "2026-12-29T16:11:48.000Z",
+      "capturedAt": "2026-12-29T16:58:37.099Z",
       "tags": [
+        "Breach",
         "Hack",
-        "Cyber",
-        "Attack"
+        "Vulnerability"
       ],
       "rewritten": false
     }
