@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-31T05:21:05.719Z",
+  "updatedAt": "2026-12-31T13:59:06.069Z",
   "count": 600,
   "stories": [
+    {
+      "id": "1sy0pvt",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "brief": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector. In the Netherlands, the outages have left some municipalities unable to pay welfare benefits and living allowances. Public broadcaster NOS reported that in Wageningen, a university town in the east of the country, 116 residents were unable to receive their weekly allowance. BNG Bank, which is owned by the Dutch state and local authorities and handles allowance payments for about 95% of the country’s municipalities, has confirmed a security incident but said it is still investigating whether there was unauthorized access to its systems. Some councils have resorted to handing out cash, while others have arranged transfers through different banks.",
+      "whyItMatters": "",
+      "words": 142,
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "sourceSite": "therecord.media",
+      "image": "http://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+      "published": "2026-12-31T11:00:00.000Z",
+      "capturedAt": "2026-12-31T13:59:06.069Z",
+      "tags": [
+        "Breach",
+        "Cyber",
+        "Attack"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0qscske",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "2026’s biggest power play",
+      "brief": "Tech companies wield enormous power over the nation’s energy systems. At the start of the year, Meta’s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for generations. “We’re very nervous,” one nearby resident told The Verge in February . ” They spoke too soon.",
+      "whyItMatters": "",
+      "words": 113,
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "2026-12-31T12:00:00.000Z",
+      "capturedAt": "2026-12-31T13:59:04.590Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "0ecina1",
       "channel": "sec",
@@ -12803,46 +12843,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/Digital-dom.png?resize=1200,667",
       "published": "2026-09-26T14:00:00.000Z",
       "capturedAt": "2026-09-26T20:44:02.462Z",
-      "tags": [],
-      "rewritten": false
-    },
-    {
-      "id": "03626ds",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Exploit.in Database Reveals the Roots of Today’s Ransomware Ecosystem",
-      "brief": "S. S. S. S. S. CISA adds Check Point, Arista VeloCloud Orchestrator, and F5 BIG-IP APM flaws to its Known Exploited Vulnerabilities catalog EvilTokens made phishing-as-a-service look easy. Then it got taken down CVE-2026-87902: how close is your WordPress to remote code execution? in covering its first three years, from February 2005 to May 2008, and the numbers inside it tell a story about Russian cybercrime that enforcement press releases don’t.",
-      "whyItMatters": "",
-      "words": 71,
-      "url": "https://securityaffairs.com/199800/cyber-crime/exploit-in-database-reveals-the-roots-of-todays-ransomware-ecosystem.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2026/09/image-73.png?resize=887%2C766&ssl=1",
-      "published": "2026-09-26T14:34:26.000Z",
-      "capturedAt": "2026-09-26T15:56:41.567Z",
-      "tags": [
-        "Breach",
-        "Hack",
-        "Ransomware"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1qml3wt",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Can Cloudflare CEO Matthew Prince save the web from AI?",
-      "brief": "Today, I’m talking with Matthew Prince, who is CEO of Cloudflare. This episode is part of a two-part series on the future of business. Matthew last joined us on the show about two and a half years ago, at what we thought then was a wild pivot point for the internet — and now it turns out things are even wilder because of AI, and Matthew and Cloudflare are right at the center of it. Cloudflare found in June that bots made up more than half of internet traffic. That number just keeps going up as more and more AI companies scrape more and more of the web, and now as more and more AI agents try and do things for people on the web.",
-      "whyItMatters": "",
-      "words": 125,
-      "url": "https://www.theverge.com/podcast/1000344/cloudflare-matthew-prince-google-zero-ai-web-advertising",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DCD_2026-09-26_Prince.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "2026-09-26T14:00:00.000Z",
-      "capturedAt": "2026-09-26T15:56:39.978Z",
       "tags": [],
       "rewritten": false
     }
