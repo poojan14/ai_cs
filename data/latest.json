@@ -1,49 +1,47 @@
 {
-  "generatedAt": "2027-01-01T05:43:43.713Z",
-  "nextUpdateAt": "2027-01-01T08:43:43.713Z",
+  "generatedAt": "2027-01-01T14:37:45.929Z",
+  "nextUpdateAt": "2027-01-01T17:37:45.929Z",
   "cycleHours": 3,
   "stories": {
     "ai": {
-      "id": "1n0dlw2",
+      "id": "1fhli9u",
       "channel": "ai",
       "channelLabel": "Artificial Intelligence",
       "channelCode": "CH-01",
-      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
-      "brief": "Carnegie Mellon University (CMU) researchers have introduced Latent Space Programming (LSP). The method edits generative models while they generate. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen. 9%. TL;DR What: LSP is a method. Its main base model, MiniMax-H3, has 33B dense parameters . Clips run 4 to 15 seconds. Token context: Not disclosed. Performance: Beats the previous best on 3 of 3 physics tests , by the research team’s own scoring. 1% for Odyssey-3 Pro. 5%. Bottom line (best): Large physics gains with no training. Bottom line (worst): Self-reported results, undisclosed cost, and no public code yet. What is Latent Space Programming? Latent Space Programming is a training-free method that lets an LLM program a generative model’s hidden states. It needs 2 parts: an LLM, and a pretrained model whose internal states can be read and modified.",
+      "title": "Meet the new tech laws of 2027",
+      "brief": "New tech rules are now in force, from California to New York. New tech rules are now in force, from California to New York. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. New York’s new social media rules for algorithmic feeds kick in on January 25th, but the rest of those on this list took effect January 1st. The rules change how the internet works in some states — and across the nation, they’ll provide data points for evaluating their effects.",
       "whyItMatters": "",
-      "words": 146,
-      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
-      "source": "MarkTechPost",
-      "sourceSite": "marktechpost.com",
-      "image": "https://www.youtube.com/embed/Kzend4JQKIk",
-      "published": "2026-12-31T17:58:14.000Z",
-      "capturedAt": "2027-01-01T05:43:42.291Z",
+      "words": 133,
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "2027-01-01T13:00:00.000Z",
+      "capturedAt": "2027-01-01T14:37:44.318Z",
       "tags": [
-        "Model",
-        "Robot",
-        "Generative"
+        "Model"
       ],
       "rewritten": false
     },
     "sec": {
-      "id": "19u5542",
+      "id": "0gyprb1",
       "channel": "sec",
       "channelLabel": "Cybersecurity",
       "channelCode": "CH-02",
-      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
-      "brief": "AI is fundamentally changing the economics of cyberattacks. Attackers can pursue more targets, discover exploitable weaknesses, and adapt their techniques at increasingly lower costs. For defenders, the challenge is not only keeping pace with these attacks but doing so economically across their entire digital estate. Recent research from CyberWarBench highlights an emerging economic asymmetry in AI-powered cyber operations. 05 per run, roughly 22 times higher in specific evaluations. Although these figures reflect different tasks and do not establish a universal attack-to-defense cost ratio, they illustrate the fundamental challenge: capable offensive AI can operate at very low marginal cost, while high-performing AI-powered defense may require substantially greater inference expenditure. Recent Microsoft Threat Intelligence research further illustrates this challenge, identifying a five-day campaign targeting 25 distinct hostnames belonging to financial institutions, with an estimated AI inference cost of approximately $30 over the entire campaign.",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "brief": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
       "whyItMatters": "",
-      "words": 142,
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
-      "source": "Microsoft Security Blog",
-      "sourceSite": "microsoft.com",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-3.webp",
-      "published": "2026-12-31T20:00:00.000Z",
-      "capturedAt": "2027-01-01T05:43:43.713Z",
+      "words": 59,
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg",
+      "published": "2027-01-01T11:30:00.000Z",
+      "capturedAt": "2027-01-01T14:37:45.928Z",
       "tags": [
         "Vulnerability",
         "Exploit",
-        "Cyber"
+        "Security"
       ],
       "rewritten": false
     }
