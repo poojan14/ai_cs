@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2027-01-01T21:36:22.957Z",
+  "updatedAt": "2027-01-02T05:08:46.426Z",
   "count": 600,
   "stories": [
+    {
+      "id": "01tst9a",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "brief": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "whyItMatters": "",
+      "words": 63,
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "sourceSite": "thehackernews.com",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg",
+      "published": "2027-01-02T01:52:58.000Z",
+      "capturedAt": "2027-01-02T05:08:46.426Z",
+      "tags": [
+        "Hack",
+        "Exploit",
+        "Threat Actor"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "0o2i88z",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "brief": "Has someone ever recorded you with a Plaud AI voice recorder? It’s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach , one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one that may have recently crossed half a billion dollars in total sales . It sells AI pins and credit-card-shaped recording devices , as well as a new set of AI recording earbuds , and says it has over 3 million users worldwide. ” Plaud is not saying how many customers are affected, and spokesperson Stella Hall declined to answer that question when we reached out.",
+      "whyItMatters": "",
+      "words": 127,
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge — AI",
+      "sourceSite": "theverge.com",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+      "published": "2027-01-01T21:08:31.000Z",
+      "capturedAt": "2027-01-02T05:08:44.936Z",
+      "tags": [],
+      "rewritten": false
+    },
     {
       "id": "1yl8jcn",
       "channel": "sec",
@@ -12806,48 +12846,6 @@
       "tags": [
         "Openai",
         "Agent"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1ais64d",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Citrix admins warned to shut down NetScalers over 2 exploited zero-days",
-      "brief": "Two unpatched Citrix NetScaler zero-day vulnerabilities are reportedly being exploited in attacks, with cybersecurity agencies, security researchers, and IT providers privately warning organizations about the flaws ahead of patches expected next week. The first signs of the incident appeared when Citrix administrators began reporting on Reddit that IT suppliers and security teams were privately contacting their organizations and advising them to shut down their NetScaler appliances. \"We got a call from our IT supplier's security team, they couldn't give any details but they advised to shut our Netscalers down immediately,\" one administrator wrote . Other administrators said law enforcement, CERTs, and national cybersecurity agencies had also been contacting organizations about the issue. \" \"We are currently rapidly reacting to rumors that multiple unpatched Citrix NetScaler RCE vulnerabilities are circulating in the wild. While details are scarce, the information is credible,\" watchTowr said .",
-      "whyItMatters": "",
-      "words": 143,
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-admins-warned-to-shut-down-netscalers-over-2-exploited-zero-days/",
-      "source": "BleepingComputer",
-      "sourceSite": "bleepingcomputer.com",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/08/27/Citrix.jpg",
-      "published": "2026-09-27T16:02:37.000Z",
-      "capturedAt": "2026-09-27T16:32:56.550Z",
-      "tags": [
-        "Exploit",
-        "Patch",
-        "Zero-Day"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "151nxk5",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "Anthropic’s Dario Amodei gets the SNL treatment",
-      "brief": "Saturday Night Live took on the AI industry’s recent warnings of doom last night, as cast member Jane Wickline offered her impression of Anthropic CEO Dario Amodei. Weekend Update host Michael Che — who sounded a little uncertain about how to pronounce Amodei’s last name — kicked the segment off by describing the CEO as having “stumbled through a press tour” where he seemingly agreed with a former employee’s claim that artificial intelligence might destroy humanity . ” “AI is not a weapon, it’s a tool: A tool for building weapons,” she declared. ”",
-      "whyItMatters": "",
-      "words": 94,
-      "url": "https://techcrunch.com/2026/09/27/anthropics-dario-amodei-gets-the-snl-treatment/",
-      "source": "TechCrunch — AI",
-      "sourceSite": "techcrunch.com",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/saturday-night-live.jpg?resize=1200,603",
-      "published": "2026-09-27T16:30:00.000Z",
-      "capturedAt": "2026-09-27T16:32:55.156Z",
-      "tags": [
-        "Anthropic"
       ],
       "rewritten": false
     }
