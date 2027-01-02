@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2027-01-02T05:08:46.426Z",
+  "updatedAt": "2027-01-02T13:09:50.862Z",
   "count": 600,
   "stories": [
+    {
+      "id": "032bgun",
+      "channel": "sec",
+      "channelLabel": "Cybersecurity",
+      "channelCode": "CH-02",
+      "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+      "brief": "S. S. S. S. CISA adds SonicWall SMA1000, Six Apart Movable Type, and Rocket flaws to its Known Exploited Vulnerabilities catalog A2A, one of the Italian largest multi-utility companies, has confirmed that attackers stole personal information belonging to some of its customers in a cyberattack detected on December 24, 2026. The incident affected servers supporting the company’s website, customer portal and MyA2A mobile app. A2A took these services offline as a precaution to prevent further unauthorized access while its security teams investigated the breach. In a statement sent to customers, A2A confirmed that the attackers used artificial intelligence to gain access to one of its databases and copy the information stored there.",
+      "whyItMatters": "",
+      "words": 112,
+      "url": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+      "source": "Security Affairs",
+      "sourceSite": "securityaffairs.com",
+      "image": "https://i0.wp.com/securityaffairs.com/wp-content/uploads/2027/01/image-3.png?resize=1024%2C569&ssl=1",
+      "published": "2027-01-02T10:51:51.000Z",
+      "capturedAt": "2027-01-02T13:09:50.861Z",
+      "tags": [
+        "Breach",
+        "Hack",
+        "Ransomware"
+      ],
+      "rewritten": false
+    },
+    {
+      "id": "15swco3",
+      "channel": "ai",
+      "channelLabel": "Artificial Intelligence",
+      "channelCode": "CH-01",
+      "title": "Beyond the Chatbot: How Autonomous AI Agents and Physical Robotics Will Reshape the World in 2027 - Howl.link",
+      "brief": "link",
+      "whyItMatters": "",
+      "words": 1,
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9wczE5cDB2ZS1DQ29aNkdNZW80NEczWUpmYklvSnlCaC1QejlJblFBM2FWczVLcEl6a3Fz",
+      "source": "Reuters Technology (Google News)",
+      "sourceSite": "news.google.com",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "published": "2027-01-02T11:20:14.000Z",
+      "capturedAt": "2027-01-02T13:09:49.230Z",
+      "tags": [
+        "Chatbot",
+        "Agent",
+        "Robot"
+      ],
+      "rewritten": false
+    },
     {
       "id": "01tst9a",
       "channel": "sec",
@@ -12803,49 +12847,6 @@
       "tags": [
         "Openai",
         "Anthropic"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "0ykedr3",
-      "channel": "sec",
-      "channelLabel": "Cybersecurity",
-      "channelCode": "CH-02",
-      "title": "Citrix Confirmed Two New NetScaler Flaws Exploited as Zero-Day",
-      "brief": "S. S. S. S. S. CISA adds Check Point, Arista VeloCloud Orchestrator, and F5 BIG-IP APM flaws to its Known Exploited Vulnerabilities catalog Citrix confirmed that two critical zero-day vulnerabilities in NetScaler ADC and NetScaler Gateway were exploited before the company released patches. The flaws allow remote code execution, meaning attackers can potentially take control of affected appliances. The first warnings did not come from Citrix. On September 26, administrators said IT providers and security teams were privately advising them to take NetScaler systems offline, sometimes without explaining why.",
-      "whyItMatters": "",
-      "words": 89,
-      "url": "https://securityaffairs.com/199873/security/citrix-confirmed-two-new-netscaler-flaws-exploited-as-zero-day.html",
-      "source": "Security Affairs",
-      "sourceSite": "securityaffairs.com",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f917.png",
-      "published": "2026-09-27T17:29:20.000Z",
-      "capturedAt": "2026-09-27T21:00:01.821Z",
-      "tags": [
-        "Hack",
-        "Vulnerability",
-        "Exploit"
-      ],
-      "rewritten": false
-    },
-    {
-      "id": "1iv32dl",
-      "channel": "ai",
-      "channelLabel": "Artificial Intelligence",
-      "channelCode": "CH-01",
-      "title": "OpenAI agents tried to ‘bruteforce’ a UN website",
-      "brief": "OpenAI’s agents resorted to increasingly aggressive tactics when they couldn’t immediately get what they wanted. OpenAI’s agents resorted to increasingly aggressive tactics when they couldn’t immediately get what they wanted. Security researcher Rowan Howard-Jones says that OpenAI agents scanned the UN Conference on Trade and Development’s (UNCTAD) statistics site over 16,000 times between April and June . While the incident doesn’t quite rise to the level of the Hugging Face hack , or the recent attacks on US government sites , it’s yet another concerning example of AI agents going outside the normal bounds to accomplish a task. According to Howard-Jones, the agents were likely tasked with retrieving publicly available data related to the Productive Capacities Index (PCI) through the UNCTADstat API.",
-      "whyItMatters": "",
-      "words": 122,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1001178/openai-agents-bruteforce-un-website",
-      "source": "The Verge — AI",
-      "sourceSite": "theverge.com",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2236154957.jpg?quality=90&strip=all&crop=0%2C10.736911387474%2C100%2C78.526177225052&w=1200",
-      "published": "2026-09-27T17:21:07.000Z",
-      "capturedAt": "2026-09-27T21:00:00.137Z",
-      "tags": [
-        "Openai",
-        "Agent"
       ],
       "rewritten": false
     }
